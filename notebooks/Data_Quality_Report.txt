@@ -1,0 +1,30 @@
+Employee Data Quality Report           column_name data_type  missing_values  missing_percentage
+0          employee_id    object               0                 0.0
+1           first_name    object               0                 0.0
+2            last_name    object               0                 0.0
+3               gender    object               0                 0.0
+4        date_of_birth    object               0                 0.0
+5            hire_date    object               1                 0.2
+6     termination_date    object             399                79.8
+7           department    object               0                 0.0
+8            job_title    object               0                 0.0
+9           manager_id    object              48                 9.6
+10            location    object               0                 0.0
+11     employment_type    object               0                 0.0
+12              salary   float64               1                 0.2
+13  performance_rating   float64              19                 3.8
+14  recruitment_source    object               0                 0.0
+
+Department Data Quality Report           column_name data_type  missing_values  missing_percentage
+0        department_id    object               0                 0.0
+1      department_name    object               0                 0.0
+2  hr_business_partner    object               0                 0.0
+
+Recruitment Data Quality Report          column_name data_type  missing_values  missing_percentage
+0        candidate_id    object               0                0.00
+1              job_id    object               0                0.00
+2    application_date    object               1                0.15
+3          offer_date    object             483               74.31
+4           hire_date    object             530               81.54
+5  recruitment_source    object               0                0.00
+6              status    object               0                0.00
