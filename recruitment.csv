@@ -1,0 +1,651 @@
+candidate_id,job_id,application_date,offer_date,hire_date,recruitment_source,status
+CAND00001,J051,2025-11-08,,,Employee Referral,Rejected
+CAND00002,J059,2024-02-16,2024-03-16,2024-03-31,Recruitment Agency,Hired
+CAND00003,J044,2025-11-17,,,Indeed,Rejected
+CAND00004,J078,2024-07-10,,,LinkedIn,Rejected
+CAND00005,J056,2024-09-22,,,LinkedIn,In Progress
+CAND00006,J022,2025-07-01,2025-08-05,2025-08-13,LinkedIn,Hired
+CAND00007,J052,2025-11-02,,,Campus Recruitment,Rejected
+CAND00008,J080,2025-11-04,2025-12-15,,Indeed,Offer Declined
+CAND00009,J051,2025-09-23,,,Campus Recruitment,Rejected
+CAND00010,J015,2024-11-05,2024-11-23,2024-11-28,Employee Referral,Hired
+CAND00011,J004,2024-01-17,,,Employee Referral,Withdrawn
+CAND00012,J031,2024-08-02,,,Employee Referral,Rejected
+CAND00013,J025,,,,Recruitment Agency,In Progress
+CAND00014,J019,2024-03-29,,,Company Website,Rejected
+CAND00015,J022,2025-04-30,,,LinkedIn,Rejected
+CAND00016,J063,2024-06-05,,,Company Website,Withdrawn
+CAND00017,J026,2025-04-27,2025-06-04,2025-06-27,Employee Referral,Hired
+CAND00018,J007,2024-10-28,,,Company Website,Rejected
+CAND00019,J075,2024-12-07,2025-01-13,2025-01-31,Company Website,Hired
+CAND00020,J005,2025-09-02,,,Indeed,Withdrawn
+CAND00021,J076,2025-05-14,,,Recruitment Agency,Rejected
+CAND00022,J008,2025-09-18,2025-10-29,,Employee Referral,Offer Declined
+CAND00023,J035,2025-06-24,2025-07-24,2025-08-15,LinkedIn,Hired
+CAND00024,J015,2025-10-25,,,Company Website,Rejected
+CAND00025,J045,2025-05-21,,,Campus Recruitment,Withdrawn
+CAND00026,J021,2025-04-04,,,LinkedIn,Withdrawn
+CAND00027,J045,2024-10-21,,,Company Website,Withdrawn
+CAND00028,J076,2025-03-24,,,Employee Referral,Rejected
+CAND00029,J060,2025-12-02,,,Recruitment Agency,Rejected
+CAND00030,J050,2024-05-14,,,Campus Recruitment,In Progress
+CAND00031,J047,2025-03-02,,,Campus Recruitment,In Progress
+CAND00032,J080,2025-04-28,,,Employee Referral,In Progress
+CAND00033,J012,2024-07-31,,,Campus Recruitment,Rejected
+CAND00034,J026,2025-11-14,,,Employee Referral,Rejected
+CAND00035,J054,2024-06-09,,,LinkedIn,Rejected
+CAND00036,J072,2025-05-20,,,Employee Referral,Rejected
+CAND00037,J046,2024-02-18,2024-03-21,,Indeed,Offer Declined
+CAND00038,J044,2025-11-24,2026-01-05,2026-01-11,LinkedIn,Hired
+CAND00039,J029,2025-03-16,2025-04-09,2025-04-17,Recruitment Agency,Hired
+CAND00040,J046,2025-05-13,,,Indeed,Rejected
+CAND00041,J035,2024-02-17,,,Recruitment Agency,In Progress
+CAND00042,J078,2024-06-03,,,Recruitment Agency,In Progress
+CAND00043,J059,2025-11-16,2025-11-29,2026-01-02,Company Website,Hired
+CAND00044,J006,2024-04-23,2024-05-09,,Recruitment Agency,Offer Declined
+CAND00045,J047,2025-06-03,2025-06-20,2025-07-22,Employee Referral,Hired
+CAND00046,J057,2024-06-09,,,Campus Recruitment,Withdrawn
+CAND00047,J020,2025-06-02,,,LinkedIn,Rejected
+CAND00048,J016,2025-10-24,,,Linkedin,Rejected
+CAND00049,J001,2024-07-25,,,Company Website,Rejected
+CAND00050,J044,2024-09-08,,,Company Website,In Progress
+CAND00051,J035,2024-10-20,,,LinkedIn,Rejected
+CAND00052,J047,2025-01-16,,,Company Website,Withdrawn
+CAND00053,J068,2025-10-06,,,Employee Referral,Withdrawn
+CAND00054,J055,2025-03-07,,,Employee Referral,In Progress
+CAND00055,J067,2025-02-27,,,Company Website,In Progress
+CAND00056,J057,2025-11-29,,,LinkedIn,Rejected
+CAND00057,J067,2024-05-29,,,Campus Recruitment,In Progress
+CAND00058,J056,2024-03-12,2024-04-11,2024-04-28,Employee Referral,Hired
+CAND00059,J020,2024-03-03,,,LinkedIn,Rejected
+CAND00060,J052,2025-08-11,2025-09-23,2025-10-07,Company Website,Hired
+CAND00061,J041,2025-11-28,,,Indeed,Withdrawn
+CAND00062,J079,2024-12-18,2025-01-14,2025-02-16,Recruitment Agency,Hired
+CAND00063,J027,2024-05-30,,,Company Website,Withdrawn
+CAND00064,J057,2025-07-11,,,Recruitment Agency,Withdrawn
+CAND00065,J052,2025-12-15,,,Campus Recruitment,Rejected
+CAND00066,J005,2024-07-21,,,LinkedIn,In Progress
+CAND00067,J017,2025-07-04,,,Campus Recruitment,Rejected
+CAND00068,J012,2025-06-16,2025-07-14,,Employee Referral,Offer Declined
+CAND00069,J044,2025-06-07,,,Recruitment Agency,Rejected
+CAND00070,J076,2025-10-12,2025-10-23,2025-11-25,Recruitment Agency,Hired
+CAND00071,J055,2024-09-21,,,Indeed,Rejected
+CAND00072,J034,2025-06-01,2025-06-14,2025-07-15,Indeed,Hired
+CAND00073,J007,2025-10-04,,,LinkedIn,Rejected
+CAND00074,J074,2025-10-28,2025-12-05,,Indeed,Offer Declined
+CAND00075,J075,2024-01-06,,,Employee Referral,Rejected
+CAND00076,J069,2025-08-02,,,Campus Recruitment,Withdrawn
+CAND00077,J037,2025-09-01,,,Indeed,Rejected
+CAND00078,J074,2025-11-13,,,Campus Recruitment,In Progress
+CAND00079,J032,2025-11-19,2025-12-23,2026-01-13,Campus Recruitment,Hired
+CAND00080,J025,2024-04-17,,,Recruitment Agency,Rejected
+CAND00081,J055,2025-01-04,,,Employee Referral,Rejected
+CAND00082,J061,2025-02-25,2025-03-10,2025-03-28,Employee Referral,Hired
+CAND00083,J068,2024-08-07,,,Indeed,Rejected
+CAND00084,J051,2025-02-16,,,Recruitment Agency,Rejected
+CAND00085,J055,2024-09-27,,,Campus Recruitment,Rejected
+CAND00086,J054,2025-03-26,,,Company Website,Withdrawn
+CAND00087,J059,2024-06-15,2024-07-03,2024-07-23,Campus Recruitment,Hired
+CAND00088,J016,2024-05-12,2024-06-23,,Recruitment Agency,Offer Declined
+CAND00089,J005,2025-12-12,,,Company Website,Rejected
+CAND00090,J078,2024-06-09,2024-07-12,,LinkedIn,Offer Declined
+CAND00090,J006,2025-02-22,2025-03-27,2025-04-19,Indeed,Hired
+CAND00092,J039,2025-06-19,2025-07-22,2025-08-05,Indeed,Hired
+CAND00093,J019,2024-10-28,,,Employee Referral,Rejected
+CAND00094,J037,2025-08-26,,,Indeed,Rejected
+CAND00095,J063,2024-08-08,,,Campus Recruitment,Rejected
+CAND00096,J054,2024-01-03,2024-02-04,2024-02-11,LinkedIn,Hired
+CAND00097,J058,2025-05-07,,,Recruitment Agency,Rejected
+CAND00098,J078,2024-12-11,,,Company Website,In Progress
+CAND00099,J059,2024-05-15,,,Recruitment Agency,In Progress
+CAND00100,J042,2025-04-05,,,Employee Referral,Withdrawn
+CAND00101,J080,2024-04-01,,,Campus Recruitment,In Progress
+CAND00102,J044,2025-02-23,,,Company Website,Rejected
+CAND00103,J012,2025-07-07,2025-08-14,2025-09-11,Indeed,Hired
+CAND00104,J040,2024-06-18,,,Recruitment Agency,Withdrawn
+CAND00105,J072,2025-07-28,,,Campus Recruitment,Withdrawn
+CAND00106,J070,2024-03-28,,,Recruitment Agency,Rejected
+CAND00107,J067,2025-08-13,,,Recruitment Agency,Withdrawn
+CAND00108,J003,2024-07-12,,,Recruitment Agency,Withdrawn
+CAND00109,J024,2024-05-03,,,Recruitment Agency,Withdrawn
+CAND00110,J032,2024-01-20,,,Employee Referral,Rejected
+CAND00111,J057,2025-12-23,,,Recruitment Agency,In Progress
+CAND00112,J042,2024-03-27,,,Recruitment Agency,In Progress
+CAND00113,J003,2025-02-15,,,Company Website,Rejected
+CAND00114,J004,2024-12-14,,,Company Website,Rejected
+CAND00115,J012,2025-06-24,,,Indeed,Rejected
+CAND00116,J037,2024-04-27,2024-06-10,,Employee Referral,Offer Declined
+CAND00117,J020,2024-05-27,,,LinkedIn,Rejected
+CAND00118,J079,2024-11-10,2024-11-30,,LinkedIn,Offer Declined
+CAND00119,J008,2024-11-29,,,Campus Recruitment,Rejected
+CAND00120,J019,2024-11-01,,,Indeed,Rejected
+CAND00121,J049,2025-02-26,,,Indeed,In Progress
+CAND00122,J076,2024-05-03,2024-05-28,2024-06-26,Recruitment Agency,Hired
+CAND00123,J050,2024-08-30,,,Recruitment Agency,Rejected
+CAND00124,J060,2024-04-27,,,Indeed,Rejected
+CAND00125,J004,2025-07-20,,,Company Website,Rejected
+CAND00126,J035,2025-02-21,,,LinkedIn,Withdrawn
+CAND00127,J072,2025-07-21,2025-08-06,,Employee Referral,Offer Declined
+CAND00128,J073,2025-10-29,,,Indeed,In Progress
+CAND00129,J065,2025-02-20,,,Campus Recruitment,Rejected
+CAND00130,J048,2024-07-27,,,Employee Referral,In Progress
+CAND00131,J055,2025-07-07,2025-08-01,,Recruitment Agency,Offer Declined
+CAND00132,J060,2025-07-22,,,LinkedIn,Rejected
+CAND00133,J001,2025-09-27,,,Employee Referral,Rejected
+CAND00134,J077,2024-03-02,2024-04-11,,Indeed,Offer Declined
+CAND00135,J045,2024-09-13,,,Company Website,In Progress
+CAND00136,J037,2025-10-09,,,Recruitment Agency,Rejected
+CAND00137,J039,2024-02-16,2024-03-31,2024-04-23,LinkedIn,Hired
+CAND00138,J018,2024-04-01,,,LinkedIn,Rejected
+CAND00139,J079,2025-07-23,2025-08-29,,Employee Referral,Offer Declined
+CAND00140,J044,2025-05-31,2025-06-30,,Campus Recruitment,Offer Declined
+CAND00141,J058,2025-10-12,,,Campus Recruitment,Rejected
+CAND00142,J044,2024-10-06,,,Indeed,Rejected
+CAND00143,J043,2024-08-03,,,Recruitment Agency,Rejected
+CAND00144,J001,2024-01-17,,,Employee Referral,In Progress
+CAND00145,J023,2025-09-15,,,LinkedIn,Rejected
+CAND00146,J063,2025-02-27,,,Campus Recruitment,Rejected
+CAND00147,J010,2025-02-06,,,Campus Recruitment,Rejected
+CAND00148,J046,2025-07-05,2025-08-12,2025-09-07,LinkedIn,Hired
+CAND00149,J050,2025-01-20,,,Indeed,In Progress
+CAND00150,J002,2024-06-30,,,Campus Recruitment,In Progress
+CAND00151,J057,2024-05-07,,,Employee Referral,Rejected
+CAND00152,J036,2024-01-10,,,LinkedIn,Rejected
+CAND00153,J025,2025-11-27,,,Indeed,In Progress
+CAND00154,J039,2024-04-02,,,Campus Recruitment,In Progress
+CAND00155,J047,2024-08-14,,,Company Website,Rejected
+CAND00156,J078,2024-02-07,,,Campus Recruitment,Unknown
+CAND00157,J073,2024-08-02,2024-09-06,2024-09-14,Indeed,Hired
+CAND00158,J025,2025-05-27,,,Recruitment Agency,Rejected
+CAND00159,J078,2025-11-06,,,Campus Recruitment,Withdrawn
+CAND00160,J017,2025-08-01,2025-08-19,2025-09-16,LinkedIn,Hired
+CAND00161,J036,2024-09-22,2024-10-16,,Recruitment Agency,Offer Declined
+CAND00162,J069,2024-07-15,,,LinkedIn,In Progress
+CAND00163,J059,2025-09-21,,,Recruitment Agency,Rejected
+CAND00164,J056,2024-01-03,2024-01-16,,Indeed,Offer Declined
+CAND00165,J067,2025-02-20,,,Campus Recruitment,Rejected
+CAND00166,J006,2025-04-22,,,Recruitment Agency,Rejected
+CAND00167,J041,2024-08-17,2024-09-22,2024-10-14,Company Website,Hired
+CAND00168,J011,2024-01-06,,,Indeed,Rejected
+CAND00169,J029,2025-08-08,,,Campus Recruitment,In Progress
+CAND00170,J032,2025-12-07,,,LinkedIn,Rejected
+CAND00171,J013,2024-07-20,2024-08-18,2024-08-25,Campus Recruitment,Hired
+CAND00172,J076,2024-01-29,,,LinkedIn,Rejected
+CAND00173,J014,2025-10-03,2025-10-29,,Employee Referral,Offer Declined
+CAND00174,J007,2025-04-29,,,Indeed,Rejected
+CAND00175,J010,2024-12-07,,,Employee Referral,Rejected
+CAND00176,J058,2025-09-06,,,LinkedIn,Withdrawn
+CAND00177,J049,2025-08-15,2025-08-28,2025-10-01,LinkedIn,Hired
+CAND00178,J009,2024-11-16,,,Campus Recruitment,In Progress
+CAND00179,J079,2024-05-10,2024-06-17,2024-06-23,Indeed,Hired
+CAND00180,J008,2025-10-03,,,LinkedIn,Rejected
+CAND00181,J080,2025-07-26,2025-08-29,2025-09-15,LinkedIn,Hired
+CAND00182,J080,2025-02-24,,,Recruitment Agency,Rejected
+CAND00183,J055,2024-01-11,,,Company Website,Rejected
+CAND00184,J004,2025-09-27,,,Indeed,Withdrawn
+CAND00185,J025,2025-04-09,,,Recruitment Agency,Rejected
+CAND00186,J074,2024-04-20,2024-05-04,2024-05-27,Employee Referral,Hired
+CAND00187,J046,2024-05-09,,,Indeed,Withdrawn
+CAND00188,J057,2025-03-07,,,Recruitment Agency,Rejected
+CAND00189,J008,2024-07-09,,,LinkedIn,Rejected
+CAND00190,J066,2024-05-10,,,Company Website,Rejected
+CAND00191,J075,2025-10-29,,,Indeed,Withdrawn
+CAND00192,J061,2025-07-08,,,Employee Referral,In Progress
+CAND00193,J048,2024-11-12,,,Indeed,Rejected
+CAND00194,J019,2024-01-09,,,Campus Recruitment,Rejected
+CAND00195,J007,2024-02-28,,,Recruitment Agency,Rejected
+CAND00196,J026,2025-03-08,,,Employee Referral,Rejected
+CAND00197,J061,2024-03-11,,,Campus Recruitment,Rejected
+CAND00198,J077,2025-12-12,,,Company Website,Withdrawn
+CAND00199,J073,2025-12-10,,,Recruitment Agency,Rejected
+CAND00200,J043,2024-12-09,,,Company Website,Withdrawn
+CAND00201,J001,2024-06-15,2024-06-27,2024-07-17,Employee Referral,Hired
+CAND00202,J060,2025-10-16,,,Employee Referral,Rejected
+CAND00203,J043,2025-09-30,,,Company Website,Rejected
+CAND00204,J001,2025-01-19,,,Employee Referral,Rejected
+CAND00205,J015,2025-01-06,2025-02-07,2025-02-12,Recruitment Agency,Hired
+CAND00206,J075,2024-05-25,,,Employee Referral,Rejected
+CAND00207,J037,2025-01-03,2025-01-14,2025-01-25,Employee Referral,Hired
+CAND00208,J023,2024-06-27,,,Indeed,Rejected
+CAND00209,J023,2024-12-13,,,Employee Referral,In Progress
+CAND00210,J003,2024-07-19,2024-08-14,2024-09-17,LinkedIn,Hired
+CAND00211,J040,2025-11-24,2025-12-11,2025-12-26,Employee Referral,Hired
+CAND00212,J022,2025-04-12,,,Indeed,Rejected
+CAND00213,J009,2025-06-23,2025-07-30,,Campus Recruitment,Offer Declined
+CAND00214,J025,2024-05-01,2024-05-19,2024-06-18,Employee Referral,Hired
+CAND00215,J041,2025-06-29,,,Indeed,Rejected
+CAND00216,J032,2025-09-05,,,Campus Recruitment,Rejected
+CAND00217,J025,2024-02-17,,,Recruitment Agency,In Progress
+CAND00218,J042,2025-07-02,,,Employee Referral,Rejected
+CAND00219,J066,2024-09-10,2024-10-07,2024-11-08,Employee Referral,Hired
+CAND00220,J011,2025-08-21,,,Employee Referral,In Progress
+CAND00221,J009,2025-04-26,,,Recruitment Agency,In Progress
+CAND00222,J066,2024-06-20,,,Campus Recruitment,Rejected
+CAND00223,J023,2025-01-18,,,Company Website,Rejected
+CAND00224,J062,2024-11-25,,,Recruitment Agency,Withdrawn
+CAND00225,J052,2025-05-21,,,Recruitment Agency,Rejected
+CAND00226,J005,2025-10-15,,,Recruitment Agency,In Progress
+CAND00227,J058,2024-07-31,,,Employee Referral,Rejected
+CAND00228,J055,2024-08-28,,,Indeed,Rejected
+CAND00229,J033,2025-01-21,,,Indeed,Rejected
+CAND00230,J067,2025-07-17,2025-08-01,2025-08-15,Company Website,Hired
+CAND00231,J060,2024-12-26,,,LinkedIn,Rejected
+CAND00232,J058,2025-06-08,,,Company Website,Withdrawn
+CAND00233,J064,2025-04-23,,,Indeed,Rejected
+CAND00234,J023,2024-11-20,,,LinkedIn,Rejected
+CAND00235,J010,2025-03-28,,,Campus Recruitment,Rejected
+CAND00236,J065,2025-01-02,,,Indeed,In Progress
+CAND00237,J036,2025-06-09,,,LinkedIn,Rejected
+CAND00238,J070,2024-08-21,2024-09-04,2024-09-20,LinkedIn,Hired
+CAND00239,J043,2024-07-24,,,Campus Recruitment,Rejected
+CAND00240,J036,2024-09-13,,,Campus Recruitment,Rejected
+CAND00241,J070,2024-07-14,,,Employee Referral,Withdrawn
+CAND00242,J052,2024-09-24,2024-10-23,2024-11-06,Indeed,Hired
+CAND00243,J002,2025-02-19,,,Campus Recruitment,In Progress
+CAND00244,J051,2025-04-28,,,Employee Referral,Withdrawn
+CAND00245,J027,2024-08-21,,,Campus Recruitment,Rejected
+CAND00246,J071,2025-04-30,,,Recruitment Agency,Rejected
+CAND00247,J044,2025-04-24,,,Company Website,Withdrawn
+CAND00248,J055,2024-03-28,,,Employee Referral,Rejected
+CAND00249,J058,2025-12-15,,,Company Website,Rejected
+CAND00250,J040,2025-07-25,2025-08-12,2025-09-04,Employee Referral,Hired
+CAND00251,J046,2024-01-10,,,Campus Recruitment,Rejected
+CAND00252,J052,2024-12-13,,,Company Website,Rejected
+CAND00253,J076,2025-12-08,,,Indeed,Rejected
+CAND00254,J018,2024-01-24,,,LinkedIn,Rejected
+CAND00255,J078,2024-06-06,2024-07-07,,Recruitment Agency,Offer Declined
+CAND00256,J049,2025-09-14,,,Company Website,Rejected
+CAND00257,J050,2024-07-28,2024-08-11,,Recruitment Agency,Offer Declined
+CAND00258,J073,2024-07-11,,,Indeed,Rejected
+CAND00259,J012,2025-04-07,,,Indeed,Withdrawn
+CAND00260,J078,2024-06-24,2024-08-08,2024-08-18,LinkedIn,Hired
+CAND00261,J037,2025-05-15,2025-06-06,2025-06-13,Company Website,Hired
+CAND00262,J068,2024-07-29,,,Campus Recruitment,Rejected
+CAND00263,J067,2024-03-12,,,Indeed,Rejected
+CAND00264,J015,2024-01-12,2024-02-17,2024-03-05,Employee Referral,Hired
+CAND00265,J009,2024-05-12,,,Company Website,Rejected
+CAND00266,J027,2025-02-02,2025-02-25,,Employee Referral,Offer Declined
+CAND00267,J061,2024-11-13,,,Campus Recruitment,Rejected
+CAND00268,J076,2024-06-11,,,Indeed,Rejected
+CAND00269,J059,2024-07-26,,,Campus Recruitment,Rejected
+CAND00270,J058,2024-10-09,,,Employee Referral,Rejected
+CAND00271,J032,2024-03-06,,,Recruitment Agency,In Progress
+CAND00272,J063,2025-06-22,,,Recruitment Agency,Rejected
+CAND00273,J012,2025-04-16,,,LinkedIn,Rejected
+CAND00274,J045,2024-10-21,,,Company Website,Withdrawn
+CAND00275,J051,2025-12-18,,,Indeed,In Progress
+CAND00276,J054,2025-09-19,,,Employee Referral,In Progress
+CAND00277,J024,2024-09-12,2024-10-19,2024-11-07,Company Website,Hired
+CAND00278,J006,2025-12-16,,,Company Website,Rejected
+CAND00279,J036,2024-09-02,,,Employee Referral,In Progress
+CAND00280,J009,2025-10-05,,,Campus Recruitment,Rejected
+CAND00281,J064,2025-12-15,,,Employee Referral,Withdrawn
+CAND00282,J048,2025-02-25,2025-04-11,,LinkedIn,Offer Declined
+CAND00283,J042,2024-03-19,,,Recruitment Agency,Withdrawn
+CAND00284,J027,2025-02-23,,,Indeed,Rejected
+CAND00285,J060,2025-06-02,2025-06-13,2025-06-20,Campus Recruitment,Hired
+CAND00286,J025,2025-01-25,,,Company Website,Rejected
+CAND00287,J018,2025-02-10,2025-03-08,2025-03-16,Campus Recruitment,Hired
+CAND00288,J063,2024-11-30,,,Company Website,Withdrawn
+CAND00289,J057,2025-04-17,2025-06-01,2025-06-27,Employee Referral,Hired
+CAND00290,J021,2024-05-23,,,Indeed,Rejected
+CAND00291,J013,2024-06-23,,,Recruitment Agency,In Progress
+CAND00292,J051,2024-06-30,,,Recruitment Agency,Rejected
+CAND00293,J020,2024-06-21,2024-07-01,2024-07-27,Indeed,Hired
+CAND00294,J005,2025-03-27,,,Employee Referral,Rejected
+CAND00295,J007,2025-11-22,,,Company Website,Rejected
+CAND00296,J014,2025-10-12,,,Campus Recruitment,In Progress
+CAND00297,J007,2025-02-03,,,Company Website,Withdrawn
+CAND00298,J032,2025-09-04,2025-10-08,2025-11-06,Employee Referral,Hired
+CAND00299,J012,2025-01-18,,,Employee Referral,In Progress
+CAND00300,J044,2024-01-17,,,LinkedIn,Rejected
+CAND00301,J029,2024-07-15,,,LinkedIn,Withdrawn
+CAND00302,J022,2024-04-08,,,Campus Recruitment,In Progress
+CAND00303,J042,2024-06-20,2024-08-01,2024-08-09,Indeed,Hired
+CAND00304,J027,2025-07-29,,,Recruitment Agency,Withdrawn
+CAND00305,J016,2025-07-08,,,Company Website,Rejected
+CAND00306,J042,2024-08-25,,,Indeed,Rejected
+CAND00307,J028,2024-06-26,2024-07-26,2024-07-31,Company Website,Hired
+CAND00308,J036,2025-04-14,,,Campus Recruitment,Rejected
+CAND00309,J009,2025-10-27,,,LinkedIn,Withdrawn
+CAND00310,J064,2024-08-11,,,Recruitment Agency,Rejected
+CAND00311,J022,2024-04-14,,,Recruitment Agency,Withdrawn
+CAND00312,J050,2024-09-14,2024-10-14,,Campus Recruitment,Offer Declined
+CAND00313,J018,2025-11-25,,,Campus Recruitment,In Progress
+CAND00314,J062,2024-12-06,2025-01-05,2025-02-06,Campus Recruitment,Hired
+CAND00315,J075,2024-03-10,,,Recruitment Agency,Rejected
+CAND00316,J030,2025-04-04,,,Campus Recruitment,Rejected
+CAND00317,J030,2025-05-30,,,LinkedIn,Rejected
+CAND00318,J040,2024-01-22,,,LinkedIn,Withdrawn
+CAND00319,J080,2024-08-30,,,Employee Referral,Withdrawn
+CAND00320,J026,2024-03-22,2024-04-24,2024-05-14,Indeed,Hired
+CAND00321,J005,2024-06-04,,,Campus Recruitment,Rejected
+CAND00322,J057,2024-08-31,,,Recruitment Agency,In Progress
+CAND00323,J067,2024-12-02,2025-01-01,2025-01-26,LinkedIn,Hired
+CAND00324,J004,2025-02-28,,,Indeed,Withdrawn
+CAND00325,J044,2024-08-22,,,Indeed,In Progress
+CAND00326,J032,2024-09-05,,,LinkedIn,Rejected
+CAND00327,J078,2025-12-04,,,Employee Referral,Withdrawn
+CAND00328,J057,2025-01-25,,,Employee Referral,Rejected
+CAND00329,J007,2025-10-06,2025-11-16,2025-11-23,Employee Referral,Hired
+CAND00330,J012,2025-10-11,2025-11-03,,Employee Referral,Offer Declined
+CAND00331,J031,2024-06-26,,,Employee Referral,Rejected
+CAND00332,J026,2025-06-03,2025-07-12,2025-07-26,Employee Referral,Hired
+CAND00333,J032,2024-09-07,,,Recruitment Agency,Rejected
+CAND00334,J026,2024-11-06,,,Company Website,Rejected
+CAND00335,J011,2024-10-05,,,Company Website,In Progress
+CAND00336,J061,2025-01-03,,,Employee Referral,Rejected
+CAND00337,J056,2025-03-27,,,Recruitment Agency,Rejected
+CAND00338,J003,2024-06-08,,,Company Website,In Progress
+CAND00339,J039,2025-01-25,,,LinkedIn,Rejected
+CAND00340,J023,2025-09-01,,,Recruitment Agency,Rejected
+CAND00341,J059,2024-09-20,,,Indeed,Rejected
+CAND00342,J062,2024-10-17,,,Recruitment Agency,Rejected
+CAND00343,J061,2024-03-14,,,Campus Recruitment,Rejected
+CAND00344,J065,2024-07-19,2024-08-10,2024-08-15,LinkedIn,Hired
+CAND00345,J051,2025-01-18,,,Company Website,Rejected
+CAND00346,J076,2025-01-17,,,Indeed,Rejected
+CAND00347,J016,2024-03-13,,,LinkedIn,Rejected
+CAND00348,J056,2025-01-29,2025-02-18,,Employee Referral,Offer Declined
+CAND00349,J045,2024-09-18,,,Campus Recruitment,In Progress
+CAND00350,J048,2025-06-05,,,Campus Recruitment,Withdrawn
+CAND00351,J032,2025-12-14,2026-01-17,2026-02-20,Company Website,Hired
+CAND00352,J004,2024-09-05,,,Indeed,Rejected
+CAND00353,J034,2025-12-15,,,Employee Referral,Withdrawn
+CAND00354,J019,2025-09-11,,,Campus Recruitment,Rejected
+CAND00355,J021,2024-09-17,,,Recruitment Agency,Rejected
+CAND00356,J050,2024-01-13,2024-01-28,2024-02-22,Campus Recruitment,Hired
+CAND00357,J067,2025-02-11,,,LinkedIn,Withdrawn
+CAND00358,J055,2024-07-12,,,Employee Referral,In Progress
+CAND00359,J069,2024-09-15,,,Recruitment Agency,Withdrawn
+CAND00360,J040,2025-11-05,,,Recruitment Agency,In Progress
+CAND00361,J012,2025-02-25,,,Campus Recruitment,Withdrawn
+CAND00362,J019,2024-04-21,,,Indeed,Withdrawn
+CAND00363,J051,2024-10-02,,,Campus Recruitment,Withdrawn
+CAND00364,J063,2025-12-16,,,Employee Referral,Rejected
+CAND00365,J037,2024-01-02,2024-02-07,2024-02-28,Company Website,Hired
+CAND00366,J018,2025-03-17,2025-04-19,2025-04-29,Campus Recruitment,Hired
+CAND00367,J015,2024-07-21,,,Recruitment Agency,Rejected
+CAND00368,J024,2025-04-06,,,Employee Referral,Rejected
+CAND00369,J034,2024-07-24,2024-08-14,2024-09-13,Employee Referral,Hired
+CAND00370,J014,2025-02-22,,,Recruitment Agency,Rejected
+CAND00371,J016,2025-10-13,2025-11-10,2025-11-17,Company Website,Hired
+CAND00372,J062,2024-10-10,2024-10-21,2024-11-13,Employee Referral,Hired
+CAND00373,J002,2025-05-11,,,LinkedIn,Withdrawn
+CAND00374,J075,2024-03-03,,,LinkedIn,Rejected
+CAND00375,J049,2024-02-12,2024-03-26,2024-04-25,LinkedIn,Hired
+CAND00376,J063,2025-09-09,,,Indeed,Rejected
+CAND00377,J055,2025-04-29,,,Recruitment Agency,Withdrawn
+CAND00378,J041,2024-12-10,,,Indeed,Rejected
+CAND00379,J079,2024-09-02,2024-10-07,,Company Website,Offer Declined
+CAND00380,J001,2024-02-28,2024-03-30,,LinkedIn,Offer Declined
+CAND00381,J018,2025-04-12,,,Company Website,In Progress
+CAND00382,J036,2024-01-27,,,Recruitment Agency,Rejected
+CAND00383,J048,2025-12-17,,,Employee Referral,Withdrawn
+CAND00384,J061,2025-04-07,,,Campus Recruitment,Withdrawn
+CAND00385,J001,2025-06-11,,,Employee Referral,Rejected
+CAND00386,J047,2025-10-15,2025-11-14,,LinkedIn,Offer Declined
+CAND00387,J057,2024-02-16,2024-03-17,,Campus Recruitment,Offer Declined
+CAND00388,J079,2024-08-27,,,Company Website,Rejected
+CAND00389,J013,2024-03-24,,,Company Website,Rejected
+CAND00390,J019,2025-01-29,,,Employee Referral,Rejected
+CAND00391,J065,2025-06-16,,,Campus Recruitment,In Progress
+CAND00392,J071,2024-02-02,2024-02-17,2024-03-02,Campus Recruitment,Hired
+CAND00393,J062,2025-04-23,2025-05-31,2025-07-05,LinkedIn,Hired
+CAND00394,J028,2025-11-09,,,Employee Referral,Rejected
+CAND00395,J012,2024-06-23,,,Campus Recruitment,Withdrawn
+CAND00396,J004,2024-04-18,,,Campus Recruitment,Rejected
+CAND00397,J050,2024-06-13,,,Indeed,In Progress
+CAND00398,J061,2024-10-14,,,Indeed,Rejected
+CAND00399,J063,2025-11-17,2025-12-05,2026-01-08,Recruitment Agency,Hired
+CAND00400,J029,2024-04-02,,,Indeed,In Progress
+CAND00401,J009,2025-08-12,,,Recruitment Agency,In Progress
+CAND00402,J049,2025-10-21,,,Campus Recruitment,Rejected
+CAND00403,J056,2025-10-31,,,Recruitment Agency,Withdrawn
+CAND00404,J038,2024-08-26,,,LinkedIn,Rejected
+CAND00405,J025,2024-03-30,2024-04-30,2024-05-28,Recruitment Agency,Hired
+CAND00406,J041,2024-04-28,,,Employee Referral,Rejected
+CAND00407,J040,2025-01-24,,,LinkedIn,Rejected
+CAND00408,J050,2024-03-04,,,Employee Referral,Rejected
+CAND00409,J017,2025-03-09,,,Indeed,Rejected
+CAND00410,J029,2025-06-16,,,Recruitment Agency,Withdrawn
+CAND00411,J059,2024-04-19,,,Recruitment Agency,Rejected
+CAND00412,J064,2024-11-19,2024-12-17,2025-01-17,Employee Referral,Hired
+CAND00413,J037,2025-11-27,,,Recruitment Agency,Rejected
+CAND00414,J005,2024-05-29,,,Campus Recruitment,Withdrawn
+CAND00415,J016,2025-09-05,,,Recruitment Agency,Rejected
+CAND00416,J028,2024-10-07,2024-11-16,,Campus Recruitment,Offer Declined
+CAND00417,J008,2025-05-21,,,Company Website,Rejected
+CAND00418,J029,2024-12-07,2024-12-30,2025-01-31,Campus Recruitment,Hired
+CAND00419,J063,2025-12-18,,,Employee Referral,Withdrawn
+CAND00420,J021,2025-02-05,,,Campus Recruitment,Rejected
+CAND00421,J055,2024-01-23,,,Indeed,Rejected
+CAND00422,J051,2025-11-25,,,Indeed,Rejected
+CAND00423,J025,2025-02-04,2025-03-04,2025-03-18,Campus Recruitment,Hired
+CAND00424,J013,2025-12-18,,,Company Website,In Progress
+CAND00425,J007,2024-05-14,,,Recruitment Agency,Rejected
+CAND00426,J021,2025-12-27,,,Campus Recruitment,Rejected
+CAND00427,J027,2025-08-14,2025-09-23,2025-10-07,Employee Referral,Hired
+CAND00428,J002,2024-08-11,,,Employee Referral,In Progress
+CAND00429,J014,2025-01-05,,,Recruitment Agency,Withdrawn
+CAND00430,J049,2025-11-25,,,Employee Referral,In Progress
+CAND00431,J008,2025-03-13,,,Employee Referral,Withdrawn
+CAND00432,J023,2024-04-08,,,Company Website,Rejected
+CAND00433,J076,2024-02-23,2024-04-05,2024-04-30,Indeed,Hired
+CAND00434,J005,2025-03-20,2025-04-24,,Employee Referral,Offer Declined
+CAND00435,J039,2024-05-01,,,Company Website,Rejected
+CAND00436,J049,2025-12-05,,,Employee Referral,Rejected
+CAND00437,J049,2025-12-09,2025-12-24,,Company Website,Offer Declined
+CAND00438,J048,2024-10-08,,,Company Website,Withdrawn
+CAND00439,J066,2024-01-12,2024-01-27,2024-02-04,Company Website,Hired
+CAND00440,J013,2024-08-18,2024-09-27,2024-10-10,Campus Recruitment,Hired
+CAND00441,J056,2025-08-30,,,Company Website,Rejected
+CAND00442,J042,2024-11-01,,,LinkedIn,Rejected
+CAND00443,J024,2024-03-06,,,Recruitment Agency,Withdrawn
+CAND00444,J051,2025-02-19,,,LinkedIn,In Progress
+CAND00445,J063,2025-07-23,,,Recruitment Agency,In Progress
+CAND00446,J069,2024-03-06,,,Recruitment Agency,Rejected
+CAND00447,J016,2025-12-31,,,Campus Recruitment,In Progress
+CAND00448,J077,2024-07-31,2024-08-17,,Employee Referral,Offer Declined
+CAND00449,J016,2025-12-12,2026-01-26,2026-02-14,Indeed,Hired
+CAND00450,J012,2024-02-10,2024-03-04,2024-03-29,Employee Referral,Hired
+CAND00451,J011,2025-07-29,,,LinkedIn,Rejected
+CAND00452,J070,2024-05-07,,,Indeed,Rejected
+CAND00453,J001,2024-06-24,,,Campus Recruitment,Rejected
+CAND00454,J038,2024-09-11,,,Recruitment Agency,Rejected
+CAND00455,J074,2025-11-05,,,Employee Referral,Rejected
+CAND00456,J046,2025-05-17,,,Recruitment Agency,Withdrawn
+CAND00457,J013,2025-09-12,,,Employee Referral,Rejected
+CAND00458,J005,2025-11-09,,,Employee Referral,In Progress
+CAND00459,J078,2024-07-11,2024-08-03,2024-09-07,Employee Referral,Hired
+CAND00460,J036,2025-07-19,,,Indeed,Rejected
+CAND00461,J010,2024-05-11,,,Company Website,Withdrawn
+CAND00462,J021,2025-07-17,,,Company Website,Rejected
+CAND00463,J055,2025-02-13,,,Indeed,Rejected
+CAND00464,J035,2025-12-12,2026-01-04,2026-01-11,Campus Recruitment,Hired
+CAND00465,J048,2025-10-10,,,Employee Referral,Withdrawn
+CAND00466,J078,2025-07-31,,,Recruitment Agency,Withdrawn
+CAND00467,J041,2024-06-16,,,Employee Referral,Rejected
+CAND00468,J032,2025-03-20,,,Recruitment Agency,Rejected
+CAND00469,J015,2024-03-20,,,Recruitment Agency,Rejected
+CAND00470,J043,2025-12-01,,,LinkedIn,Rejected
+CAND00471,J019,2025-10-17,2025-11-17,2025-12-16,Indeed,Hired
+CAND00472,J049,2024-08-19,,,LinkedIn,Rejected
+CAND00473,J016,2024-08-15,,,LinkedIn,Rejected
+CAND00474,J076,2024-06-28,,,Indeed,Rejected
+CAND00475,J037,2025-05-16,2025-06-17,2025-07-14,Recruitment Agency,Hired
+CAND00476,J007,2025-07-18,,,LinkedIn,Rejected
+CAND00477,J024,2024-06-23,,,Company Website,Rejected
+CAND00478,J069,2024-12-19,,,Campus Recruitment,In Progress
+CAND00479,J062,2025-07-18,,,Company Website,Rejected
+CAND00480,J020,2025-08-29,2025-09-08,2025-10-04,Recruitment Agency,Hired
+CAND00481,J035,2025-11-04,2025-12-08,2025-12-31,Campus Recruitment,Hired
+CAND00482,J048,2024-02-24,,,Campus Recruitment,In Progress
+CAND00483,J078,2025-12-25,,,Campus Recruitment,In Progress
+CAND00484,J057,2025-03-04,,,Employee Referral,Withdrawn
+CAND00485,J037,2024-12-28,,,Recruitment Agency,In Progress
+CAND00486,J030,2024-10-09,2024-11-21,,Campus Recruitment,Offer Declined
+CAND00487,J040,2024-11-08,,,LinkedIn,Withdrawn
+CAND00488,J011,2025-02-20,,,LinkedIn,In Progress
+CAND00489,J022,2024-03-19,,,LinkedIn,Withdrawn
+CAND00490,J002,2025-08-12,2025-09-09,2025-10-01,Company Website,Hired
+CAND00491,J018,2025-03-10,,,Campus Recruitment,Withdrawn
+CAND00492,J069,2025-05-06,,,Campus Recruitment,Rejected
+CAND00493,J001,2025-12-15,2025-12-25,2026-01-18,Employee Referral,Hired
+CAND00494,J045,2025-03-11,,,Campus Recruitment,Withdrawn
+CAND00495,J078,2024-09-07,2024-10-20,,Campus Recruitment,Offer Declined
+CAND00496,J068,2024-02-13,,,Employee Referral,Rejected
+CAND00497,J066,2024-08-18,2024-09-20,2024-10-21,Employee Referral,Hired
+CAND00498,J049,2024-12-27,2025-02-02,,Company Website,Offer Declined
+CAND00499,J044,2024-06-23,,,LinkedIn,Rejected
+CAND00500,J016,2025-11-26,,,Recruitment Agency,Rejected
+CAND00501,J034,2024-10-24,,,Indeed,Rejected
+CAND00502,J066,2024-08-06,2024-09-10,2024-09-21,Indeed,Hired
+CAND00503,J046,2024-02-06,2024-03-18,,LinkedIn,Offer Declined
+CAND00504,J039,2024-01-07,,,Indeed,Withdrawn
+CAND00505,J024,2024-12-28,2025-01-29,2025-03-03,Campus Recruitment,Hired
+CAND00506,J056,2025-02-15,,,LinkedIn,Rejected
+CAND00507,J066,2025-05-18,,,Recruitment Agency,Rejected
+CAND00508,J001,2024-06-06,,,Company Website,Rejected
+CAND00509,J029,2024-06-08,,,Indeed,In Progress
+CAND00510,J047,2025-04-26,,,Indeed,Rejected
+CAND00511,J035,2025-03-14,,,Recruitment Agency,In Progress
+CAND00512,J018,2024-04-21,2024-05-29,,Employee Referral,Offer Declined
+CAND00513,J046,2024-12-28,,,LinkedIn,Withdrawn
+CAND00514,J037,2025-12-27,,,Employee Referral,Rejected
+CAND00515,J005,2024-02-11,2024-03-18,2024-04-15,Indeed,Hired
+CAND00516,J035,2024-06-13,,,Company Website,Withdrawn
+CAND00517,J064,2024-05-01,,,Recruitment Agency,Rejected
+CAND00518,J052,2025-11-29,,,Indeed,Withdrawn
+CAND00519,J050,2025-05-28,,,Campus Recruitment,Withdrawn
+CAND00520,J017,2024-05-14,2024-05-30,2024-06-29,LinkedIn,Hired
+CAND00521,J031,2024-06-08,,,LinkedIn,Rejected
+CAND00522,J055,2024-02-23,,,Indeed,Withdrawn
+CAND00523,J062,2025-09-03,,,Company Website,Withdrawn
+CAND00524,J055,2024-10-23,,,LinkedIn,Rejected
+CAND00525,J066,2024-09-10,,,Campus Recruitment,Withdrawn
+CAND00526,J034,2024-07-10,,,LinkedIn,Rejected
+CAND00527,J026,2025-12-18,,,Company Website,Rejected
+CAND00528,J065,2025-04-30,,,LinkedIn,Withdrawn
+CAND00529,J020,2025-09-17,,,Recruitment Agency,Rejected
+CAND00530,J025,2024-08-22,2024-09-26,2024-10-02,Indeed,Hired
+CAND00531,J026,2024-05-29,,,Recruitment Agency,Rejected
+CAND00532,J053,2024-04-03,,,Company Website,In Progress
+CAND00533,J030,2025-06-21,,,Campus Recruitment,Rejected
+CAND00534,J008,2024-08-15,,,Company Website,Rejected
+CAND00535,J039,2025-06-06,,,LinkedIn,Rejected
+CAND00536,J045,2024-04-22,,,Indeed,Rejected
+CAND00537,J007,2025-12-29,,,Indeed,Rejected
+CAND00538,J042,2024-07-05,2024-07-18,2024-08-13,Campus Recruitment,Hired
+CAND00539,J078,2024-08-05,,,Indeed,Rejected
+CAND00540,J063,2024-04-13,,,Indeed,Rejected
+CAND00541,J013,2025-01-07,,,LinkedIn,Rejected
+CAND00542,J043,2025-11-16,2025-12-31,2026-01-29,Employee Referral,Hired
+CAND00543,J076,2025-01-04,,,Indeed,Withdrawn
+CAND00544,J036,2025-06-25,,,Employee Referral,Rejected
+CAND00545,J014,2024-08-03,,,LinkedIn,Rejected
+CAND00546,J016,2024-05-13,,,Recruitment Agency,Withdrawn
+CAND00547,J025,2024-02-12,,,Campus Recruitment,Rejected
+CAND00548,J010,2024-07-16,,,LinkedIn,Withdrawn
+CAND00549,J061,2025-07-13,,,Indeed,Withdrawn
+CAND00550,J006,2024-07-25,,,Employee Referral,Rejected
+CAND00551,J033,2024-05-10,,,Recruitment Agency,Rejected
+CAND00552,J016,2025-07-27,2025-08-29,,Company Website,Offer Declined
+CAND00553,J003,2025-03-22,2025-04-27,2025-05-18,Recruitment Agency,Hired
+CAND00554,J017,2024-06-19,,,Campus Recruitment,Rejected
+CAND00555,J025,2024-10-23,2024-11-05,2024-12-05,Campus Recruitment,Hired
+CAND00556,J066,2025-02-11,,,Recruitment Agency,Rejected
+CAND00557,J050,2024-03-17,2024-04-28,2024-05-15,Recruitment Agency,Hired
+CAND00558,J024,2025-02-14,,,Employee Referral,Rejected
+CAND00559,J002,2024-01-04,2024-01-27,2024-02-19,Campus Recruitment,Hired
+CAND00560,J068,2025-06-09,,,Campus Recruitment,Rejected
+CAND00561,J038,2024-09-22,,,Employee Referral,Rejected
+CAND00562,J022,2025-12-26,,,LinkedIn,Rejected
+CAND00563,J019,2024-08-17,2024-09-11,2024-09-25,LinkedIn,Hired
+CAND00564,J007,2024-10-11,,,Indeed,In Progress
+CAND00565,J015,2025-10-19,2025-11-11,,Recruitment Agency,Offer Declined
+CAND00566,J078,2024-01-02,,,Campus Recruitment,Withdrawn
+CAND00567,J071,2025-01-12,,,Campus Recruitment,Rejected
+CAND00568,J079,2024-09-27,,,Company Website,Withdrawn
+CAND00569,J002,2024-10-28,,,LinkedIn,Rejected
+CAND00570,J023,2024-12-30,,,Indeed,Rejected
+CAND00571,J075,2024-09-19,2024-11-02,,Campus Recruitment,Offer Declined
+CAND00572,J049,2024-04-18,,,Campus Recruitment,Withdrawn
+CAND00573,J078,2025-10-31,,,Campus Recruitment,Rejected
+CAND00574,J029,2025-07-18,,,Company Website,Rejected
+CAND00575,J051,2024-11-28,,,Recruitment Agency,Rejected
+CAND00576,J056,2024-06-08,,,Campus Recruitment,Rejected
+CAND00577,J024,2025-01-12,2025-02-21,2025-02-28,Company Website,Hired
+CAND00578,J025,2025-04-15,,,Employee Referral,Rejected
+CAND00579,J024,2025-08-06,,,Campus Recruitment,Rejected
+CAND00580,J021,2025-10-25,,,Indeed,Rejected
+CAND00581,J078,2024-06-30,,,Campus Recruitment,In Progress
+CAND00582,J059,2024-07-11,2024-07-25,2024-08-12,Employee Referral,Hired
+CAND00583,J068,2025-10-22,2025-11-07,,Campus Recruitment,Offer Declined
+CAND00584,J078,2024-05-20,,,LinkedIn,Withdrawn
+CAND00585,J015,2024-04-12,,,LinkedIn,Rejected
+CAND00586,J006,2024-01-14,,,Campus Recruitment,In Progress
+CAND00587,J035,2024-05-15,,,LinkedIn,Rejected
+CAND00588,J014,2024-05-26,2024-06-05,,LinkedIn,Offer Declined
+CAND00589,J011,2025-07-09,,,Indeed,Withdrawn
+CAND00590,J040,2024-07-26,2024-09-02,2024-10-03,Employee Referral,Hired
+CAND00591,J008,2024-12-05,,,Employee Referral,Rejected
+CAND00592,J070,2025-07-10,,,Campus Recruitment,Withdrawn
+CAND00593,J038,2024-05-06,2024-05-18,2024-05-26,Recruitment Agency,Hired
+CAND00594,J019,2024-04-15,,,Company Website,Rejected
+CAND00595,J030,2024-01-02,,,LinkedIn,In Progress
+CAND00596,J037,2025-03-13,,,Indeed,Rejected
+CAND00597,J050,2024-08-19,,,Campus Recruitment,In Progress
+CAND00598,J063,2025-12-04,,,LinkedIn,In Progress
+CAND00599,J037,2024-06-22,2024-07-16,,LinkedIn,Offer Declined
+CAND00600,J011,2024-12-31,2025-01-31,2025-02-08,Indeed,Hired
+CAND00601,J055,2024-02-14,,,Employee Referral,Rejected
+CAND00602,J055,2025-06-27,,,Employee Referral,Rejected
+CAND00603,J039,2024-06-02,,,Campus Recruitment,In Progress
+CAND00604,J014,2025-10-01,,,Indeed,In Progress
+CAND00605,J048,2024-10-04,,,Campus Recruitment,In Progress
+CAND00606,J010,2024-09-28,,,Campus Recruitment,In Progress
+CAND00607,J019,2024-01-03,,,Employee Referral,In Progress
+CAND00608,J009,2024-11-23,2024-12-31,2025-01-28,Company Website,Hired
+CAND00609,J036,2024-04-25,,,Campus Recruitment,Rejected
+CAND00610,J046,2024-05-28,2024-06-15,2024-06-25,Company Website,Hired
+CAND00611,J053,2024-11-22,,,Company Website,Rejected
+CAND00612,J018,2025-09-08,,,Indeed,In Progress
+CAND00613,J054,2025-10-31,,,Company Website,In Progress
+CAND00614,J064,2025-07-16,,,Recruitment Agency,Rejected
+CAND00615,J050,2025-06-29,,,Employee Referral,Rejected
+CAND00616,J068,2024-03-26,,,Company Website,Rejected
+CAND00617,J029,2025-08-14,,,Campus Recruitment,In Progress
+CAND00618,J003,2025-12-20,2026-01-22,2026-01-27,Employee Referral,Hired
+CAND00619,J015,2025-01-06,,,Employee Referral,Rejected
+CAND00620,J018,2024-03-02,,,Indeed,In Progress
+CAND00621,J054,2024-10-28,,,Recruitment Agency,Rejected
+CAND00622,J008,2024-09-05,,,Employee Referral,Rejected
+CAND00623,J004,2024-05-21,2024-06-09,2024-06-26,Campus Recruitment,Hired
+CAND00624,J014,2025-12-13,2026-01-15,,LinkedIn,Offer Declined
+CAND00625,J077,2025-11-09,,,Company Website,Rejected
+CAND00626,J032,2024-06-10,2024-07-13,2024-07-22,LinkedIn,Hired
+CAND00627,J061,2024-03-19,2024-04-24,2024-05-03,Employee Referral,Hired
+CAND00628,J039,2024-05-23,,,Campus Recruitment,Withdrawn
+CAND00629,J057,2025-04-26,,,Indeed,Rejected
+CAND00630,J015,2025-10-22,,,Indeed,Withdrawn
+CAND00631,J065,2024-06-08,2024-06-20,2024-07-14,Employee Referral,Hired
+CAND00632,J071,2024-06-13,2024-07-20,2024-08-15,Company Website,Hired
+CAND00633,J065,2025-12-29,,,Recruitment Agency,In Progress
+CAND00634,J021,2024-11-09,,,Company Website,Withdrawn
+CAND00635,J017,2024-10-05,2024-11-17,,Company Website,Offer Declined
+CAND00636,J029,2024-08-04,,,LinkedIn,Rejected
+CAND00637,J072,2025-02-05,,,Campus Recruitment,Rejected
+CAND00638,J060,2025-09-11,,,Campus Recruitment,In Progress
+CAND00639,J052,2025-05-03,,,Campus Recruitment,Rejected
+CAND00640,J025,2025-01-24,2025-02-26,2025-03-23,Company Website,Hired
+CAND00641,J043,2024-10-03,2024-10-17,2024-11-02,Recruitment Agency,Hired
+CAND00642,J070,2024-01-29,,,Employee Referral,Rejected
+CAND00643,J025,2024-04-19,2024-04-29,2024-05-28,Indeed,Hired
+CAND00644,J031,2025-07-18,,,LinkedIn,Rejected
+CAND00645,J006,2024-10-02,2024-10-14,2024-11-06,Company Website,Hired
+CAND00646,J002,2024-02-19,,,Indeed,Rejected
+CAND00647,J065,2024-12-31,,,Company Website,Withdrawn
+CAND00648,J046,2024-07-18,,,Company Website,Rejected
+CAND00649,J043,2024-05-12,,,LinkedIn,Withdrawn
+CAND00650,J013,2025-02-21,,,Recruitment Agency,In Progress
