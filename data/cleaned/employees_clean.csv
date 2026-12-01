@@ -1,0 +1,501 @@
+employee_id,first_name,last_name,gender,date_of_birth,hire_date,termination_date,department,job_title,manager_id,location,employment_type,salary,performance_rating,recruitment_source,duplicate_employee_id,missing_hire_date,missing_salary,invalid_termination_date,invalid_gender_category
+EMP0001,Alice,Thomas,Male,1981-12-20,2020-04-01,2022-01-14,Information Technology,IT Support Specialist,EMP0445,Paris,Full-time,34000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0002,Sarah,Moreau,Male,1997-08-20,2025-10-01,2025-12-30,Information Technology,IT Support Specialist,EMP0352,Paris,Part-time,82000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0003,Anna,Lefebvre,Female,1968-09-04,2022-10-10,2025-02-24,Information Technology,Software Engineer,EMP0356,Lyon,Full-time,59000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0004,Louis,Garnier,Male,1992-06-11,2025-12-08,,Marketing,Marketing Specialist,EMP0192,Paris,Full-time,47000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0005,Sofia,Richard,Female,1992-09-23,2024-02-01,,Finance,Accountant,EMP0295,Paris,Full-time,74000.0,2.0,Indeed,False,False,False,False,False
+EMP0006,Camille,Thomas,Male,1979-09-14,2023-04-04,,Operations,Operations Manager,EMP0133,Lille,Full-time,30000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0007,Paul,Andre,Male,1988-03-25,2025-05-12,,Information Technology,Data Analyst,EMP0030,Bordeaux,Fixed-term,38000.0,2.0,Indeed,False,False,False,False,False
+EMP0008,Chloe,Faure,Prefer not to say,1995-10-31,2023-10-21,,Information Technology,IT Support Specialist,EMP0237,Bordeaux,Full-time,79000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0009,Paul,Petit,Prefer not to say,1994-07-09,2023-09-26,,Information Technology,Data Analyst,EMP0070,Bordeaux,Full-time,86000.0,1.0,Campus Recruitment,False,False,False,False,False
+EMP0010,Anna,Petit,Prefer not to say,1974-03-10,2022-10-25,2025-07-01,Sales,Business Development Representative,EMP0028,Lille,Fixed-term,62000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0011,Theo,Martin,Female,1973-09-17,2024-09-10,,Information Technology,Software Engineer,EMP0215,Remote,Fixed-term,90000.0,4.0,Recruitment Agency,False,False,False,False,False
+EMP0012,Amir,Robert,Prefer not to say,1981-08-10,2022-06-13,,Customer Support,Customer Support Specialist,EMP0490,Marseille,Full-time,33000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0013,Adam,Faure,Non-binary,1997-12-17,2025-03-01,2025-10-12,Product,UX Designer,EMP0149,Lyon,Full-time,76000.0,3.0,Indeed,False,False,False,False,False
+EMP0014,Sofia,Bernard,Female,1982-03-29,2024-10-20,,Information Technology,IT Support Specialist,EMP0328,Paris,Full-time,43000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0015,Lina,Fournier,Female,1966-05-10,2019-05-09,,Sales,Sales Manager,,Bordeaux,Full-time,76000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0016,Lucas,Lefebvre,Female,1998-09-02,2023-07-26,2024-01-31,Information Technology,Data Analyst,EMP0393,Bordeaux,Fixed-term,72000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0017,Juliette,Garnier,Female,1977-01-23,2020-03-23,,Sales,Account Executive,EMP0392,Paris,Full-time,87000.0,2.0,Employee Referral,False,False,False,False,False
+EMP0018,Lucas,Richard,Male,1968-05-14,,,Product,Product Owner,EMP0386,Paris,Full-time,42000.0,3.0,Employee Referral,False,True,False,False,False
+EMP0019,Lea,Laurent,Male,2000-10-26,2023-05-19,,Information Technology,IT Support Specialist,EMP0166,Remote,Full-time,72000.0,3.0,Company Website,False,False,False,False,False
+EMP0020,Manon,Thomas,Female,1965-06-20,2025-06-30,,Operations,Operations Manager,EMP0424,Paris,Full-time,85000.0,2.0,Employee Referral,False,False,False,False,False
+EMP0021,Adam,Mercier,Prefer not to say,1981-02-06,2019-10-06,,Sales,Business Development Representative,EMP0410,Remote,Full-time,31000.0,2.0,Indeed,False,False,False,False,False
+EMP0022,Emma,Martin,Female,1988-03-09,2021-04-16,,Information Technology,Systems Administrator,EMP0351,Marseille,Full-time,49000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0023,Gabriel,Richard,Male,1966-07-28,2025-04-25,,Sales,Sales Operations Analyst,EMP0186,Bordeaux,Full-time,33000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0024,Leo,Petit,Male,1960-09-13,2022-05-24,,Marketing,Content Manager,EMP0297,Paris,Fixed-term,87000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0025,Emma,Faure,Male,1990-10-05,2025-10-13,,Information Technology,Systems Administrator,EMP0074,Bordeaux,Full-time,89000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0026,Elena,Perrin,Female,1983-07-02,2019-06-30,2021-03-16,Finance,Accountant,EMP0266,Lyon,Full-time,35000.0,5.0,Indeed,False,False,False,False,False
+EMP0027,Arthur,Durand,Female,1973-04-14,2023-02-21,,Sales,Sales Manager,EMP0399,Marseille,Full-time,93000.0,1.0,Recruitment Agency,False,False,False,False,False
+EMP0028,Nathan,Perrin,Male,1996-06-16,2022-12-19,,Product,Product Owner,EMP0175,Paris,Fixed-term,39000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0029,Yasmine,Bernard,Male,1996-12-08,2022-09-22,,Operations,Process Specialist,,Paris,Part-time,81000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0030,Arthur,Faure,Male,1980-06-01,2024-02-29,,Information Technology,Systems Administrator,EMP0112,Marseille,Full-time,33000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0031,Jules,Michel,Prefer not to say,1962-06-23,2025-01-05,,Finance,Finance Manager,EMP0114,Lyon,Full-time,46000.0,2.0,Campus Recruitment,False,False,False,False,False
+EMP0032,Paul,Boyer,Male,1977-01-19,2024-09-25,2025-10-15,Information Technology,IT Support Specialist,EMP0408,Paris,Full-time,64000.0,4.0,Recruitment Agency,False,False,False,False,False
+EMP0033,Sarah,Lefebvre,Male,1989-08-15,2019-10-14,,Marketing,Digital Marketing Analyst,,Lyon,Full-time,62000.0,4.0,Recruitment Agency,False,False,False,False,False
+EMP0034,Gabriel,Durand,Male,1994-01-05,2021-02-24,,Marketing,Brand Manager,EMP0426,Bordeaux,Full-time,65000.0,1.0,LinkedIn,False,False,False,False,False
+EMP0035,Adam,Thomas,Male,2001-09-18,2025-10-20,,Sales,Business Development Representative,,Lyon,Full-time,92000.0,4.0,Company Website,False,False,False,False,False
+EMP0036,Yasmine,Chevalier,Female,1981-01-26,2025-12-11,,Marketing,Marketing Specialist,EMP0365,Lyon,Full-time,44000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0037,Hugo,Chevalier,Female,1994-06-13,2025-06-15,2025-12-11,Sales,Sales Operations Analyst,EMP0388,Paris,Full-time,78000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0038,Sarah,Chevalier,Female,1982-05-10,2024-10-22,,Product,Product Owner,EMP0214,Marseille,Full-time,64000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0039,Amir,Chevalier,Male,2000-01-02,2024-08-29,,Customer Support,Support Team Lead,EMP0040,Lyon,Full-time,45000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0040,Ines,Guerin,Female,1966-12-13,2021-09-06,,Operations,Operations Manager,EMP0068,Marseille,Full-time,33000.0,2.0,Recruitment Agency,False,False,False,False,False
+EMP0041,Elena,Martin,Female,1989-09-07,2019-09-21,,Sales,Sales Operations Analyst,,Lyon,Full-time,89000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0042,Louis,Fournier,Prefer not to say,1994-12-27,2022-12-11,,Customer Support,Customer Support Specialist,EMP0160,Paris,Full-time,65000.0,4.0,Company Website,False,False,False,False,False
+EMP0043,Lina,Mercier,Male,1996-04-09,2024-06-12,2025-03-01,Operations,Operations Analyst,EMP0072,Paris,Fixed-term,64000.0,5.0,Campus Recruitment,False,False,False,False,False
+EMP0044,Amir,Legrand,Female,1976-04-20,2023-10-22,2025-05-06,Human Resources,HR Business Partner,EMP0456,Paris,Full-time,79000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0045,Louis,Durand,Female,1964-09-02,2019-12-02,,Product,Product Manager,,Marseille,Full-time,72000.0,4.0,Company Website,False,False,False,False,False
+EMP0046,Paul,Guerin,Female,1970-04-06,2021-09-04,2025-09-04,Sales,Account Executive,EMP0497,Bordeaux,Full-time,39000.0,4.0,Company Website,False,False,False,False,False
+EMP0047,Lea,Thomas,Non-binary,1969-09-12,2020-11-01,,Marketing,Content Manager,EMP0364,Paris,Full-time,53000.0,5.0,Recruitment Agency,False,False,False,False,False
+EMP0048,Sofia,Simon,Male,1970-11-10,2022-05-20,,Operations,Operations Analyst,EMP0382,Lille,Full-time,72000.0,2.0,Employee Referral,False,False,False,False,False
+EMP0049,Ethan,Chevalier,Female,2001-03-30,2024-06-30,2025-04-01,Operations,Process Specialist,EMP0114,Lyon,Full-time,46000.0,4.0,Campus Recruitment,False,False,False,False,False
+EMP0050,Ines,Simon,Female,1982-01-09,2025-08-23,,Customer Support,Customer Support Specialist,EMP0356,Lyon,Fixed-term,59000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0051,Lea,Thomas,Female,1991-10-31,2022-08-24,2024-01-30,Operations,Operations Manager,EMP0117,Bordeaux,Fixed-term,47000.0,1.0,Indeed,False,False,False,False,False
+EMP0052,Elena,Dubois,Male,1981-07-23,2024-06-24,,Operations,Project Coordinator,EMP0108,Marseille,Full-time,34000.0,3.0,Company Website,False,False,False,False,False
+EMP0053,Hugo,Boyer,Male,1990-11-03,2023-02-20,,Sales,Sales Manager,EMP0041,Paris,Full-time,46000.0,3.0,Indeed,False,False,False,False,False
+EMP0054,Hugo,Legrand,Male,1976-08-10,2025-01-03,,Information Technology,IT Support Specialist,EMP0391,Paris,Full-time,79000.0,4.0,Indeed,False,False,False,False,False
+EMP0055,Theo,Petit,Prefer not to say,1971-05-10,2023-01-18,2023-05-02,Information Technology,Software Engineer,EMP0040,Lyon,Full-time,36000.0,4.0,Indeed,False,False,False,False,False
+EMP0056,Emma,Mercier,Female,1990-07-26,2024-04-06,,Finance,Financial Analyst,EMP0248,Paris,Fixed-term,83000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0057,Manon,Lefebvre,Female,1967-08-23,2025-04-24,,Product,Product Owner,EMP0022,Lille,Full-time,81000.0,3.0,Indeed,False,False,False,False,False
+EMP0058,Lea,Moreau,Male,1998-06-21,2022-05-02,,Information Technology,Software Engineer,EMP0017,Paris,Full-time,91000.0,3.0,Company Website,False,False,False,False,False
+EMP0059,Elena,Garnier,Female,1974-01-16,2020-12-12,,Human Resources,HR Business Partner,EMP0263,Paris,Full-time,44000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0060,Nathan,Francois,Male,1977-09-30,2021-08-14,,Sales,Business Development Representative,EMP0241,Lyon,Full-time,83000.0,2.0,Recruitment Agency,False,False,False,False,False
+EMP0061,Emma,Blanc,Male,1999-05-26,2025-05-20,,Finance,Financial Analyst,EMP0130,Lille,Full-time,62000.0,3.0,Campus Recruitment,True,False,False,False,False
+EMP0061,Adam,Legrand,Prefer not to say,1962-04-27,2022-08-13,,Finance,Finance Manager,EMP0155,Lyon,Part-time,92000.0,,Indeed,True,False,False,False,False
+EMP0063,Arthur,Garcia,Female,1999-09-03,2020-12-18,,Product,UX Designer,EMP0387,Paris,Full-time,61000.0,2.0,Indeed,False,False,False,False,False
+EMP0064,Emma,Simon,Male,1989-08-03,2020-03-04,,Sales,Business Development Representative,EMP0064,Paris,Full-time,79000.0,1.0,Employee Referral,False,False,False,False,False
+EMP0065,Sofia,Roux,Male,1960-02-07,2023-07-14,,Marketing,Marketing Specialist,,Paris,Full-time,52000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0066,Gabriel,Andre,Male,1999-04-22,2025-02-27,2025-08-09,Customer Support,Customer Support Specialist,EMP0462,Lyon,Full-time,82000.0,4.0,Indeed,False,False,False,False,False
+EMP0067,Camille,Garcia,Female,1970-03-06,2020-01-17,,Sales,Sales Operations Analyst,EMP0344,Remote,Part-time,76000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0068,Juliette,Garnier,Non-binary,1972-12-22,2021-09-25,,Information Technology,Systems Administrator,EMP0047,Paris,Full-time,86000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0069,Ethan,Fournier,Female,1960-03-25,2024-09-10,,Information Technology,Data Analyst,EMP0383,Paris,Full-time,61000.0,2.0,Campus Recruitment,False,False,False,False,False
+EMP0070,Sarah,Boyer,Prefer not to say,1988-11-13,2025-02-03,,Customer Support,Customer Success Manager,,Marseille,Full-time,85000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0071,Maya,Petit,Female,1973-08-24,2023-04-11,,Sales,Sales Operations Analyst,,Paris,Full-time,86000.0,4.0,Indeed,False,False,False,False,False
+EMP0072,Sarah,Garnier,Male,1973-11-06,2020-08-13,,Human Resources,HR Business Partner,EMP0083,Remote,Full-time,55000.0,2.0,Indeed,False,False,False,False,False
+EMP0073,Hugo,Chevalier,Female,1963-03-22,2024-06-21,,Marketing,Marketing Specialist,EMP0400,Lyon,Full-time,43000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0074,Adam,Francois,Female,1964-02-16,2022-05-11,,Information Technology,IT Support Specialist,EMP0124,Paris,Full-time,44000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0075,Camille,Clement,Female,1994-04-27,2019-11-20,,Marketing,Marketing Specialist,EMP0035,Lille,Fixed-term,59000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0076,Maya,Garnier,Prefer not to say,1974-03-04,2024-03-20,,Human Resources,Talent Acquisition Specialist,EMP0297,Paris,Internship,92000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0077,Adam,Lefebvre,Male,1969-07-26,2023-04-25,,Information Technology,Data Analyst,EMP0271,Paris,Full-time,48000.0,,Campus Recruitment,False,False,False,False,False
+EMP0078,Lea,Blanc,Male,2004-07-24,2019-07-20,,Customer Support,Customer Success Manager,EMP0099,Marseille,Full-time,82000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0079,Paul,Garcia,Female,1963-07-15,2020-07-14,,Information Technology,IT Support Specialist,,Paris,Full-time,34000.0,3.0,Company Website,False,False,False,False,False
+EMP0080,Juliette,Laurent,Male,1992-10-27,2025-01-18,,Sales,Business Development Representative,EMP0387,Bordeaux,Part-time,83000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0081,Ethan,Michel,Female,1972-08-17,2024-04-02,,Operations,Operations Analyst,EMP0499,Bordeaux,Full-time,55000.0,4.0,Indeed,False,False,False,False,False
+EMP0082,Hugo,Clement,Male,1971-02-01,2019-02-27,,Sales,Sales Manager,EMP0474,Lyon,Full-time,83000.0,5.0,Indeed,False,False,False,False,False
+EMP0083,Jules,Petit,Female,1989-06-05,2025-12-12,,Product,Product Analyst,EMP0259,Paris,Full-time,89000.0,3.0,Company Website,False,False,False,False,False
+EMP0084,Elena,Andre,Female,2004-03-12,2019-06-02,,Finance,Payroll Specialist,EMP0244,Lyon,Full-time,53000.0,5.0,Employee Referral,False,False,False,False,False
+EMP0085,Maya,Dubois,Male,1968-11-18,2020-09-24,,Customer Support,Customer Success Manager,EMP0302,Paris,Fixed-term,74000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0086,Lea,Faure,Female,1992-03-06,2023-02-13,,Human Resources,HR Generalist,EMP0345,Paris,Internship,83000.0,2.0,Campus Recruitment,False,False,False,False,False
+EMP0087,Louis,Simon,Female,1971-04-19,2022-09-28,,Operations,Operations Manager,,Bordeaux,Part-time,67000.0,4.0,Indeed,False,False,False,False,False
+EMP0088,Juliette,Dubois,Male,1971-08-30,2025-09-07,2025-12-10,Sales,Business Development Representative,EMP0182,Paris,Full-time,37000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0089,Noah,Bernard,Male,1970-03-13,2021-12-22,2018-02-01,Operations,Project Coordinator,,Lyon,Full-time,35000.0,3.0,Employee Referral,False,False,False,True,False
+EMP0090,Chloe,Thomas,Female,1996-01-12,2019-05-08,2024-12-18,Sales,Sales Manager,EMP0264,Paris,Full-time,88000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0091,Hugo,Garnier,Male,1989-03-04,2025-07-25,,Information Technology,IT Support Specialist,EMP0058,Lyon,Full-time,57000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0092,Adam,Morin,Male,2000-09-07,2021-07-24,,Sales,Sales Operations Analyst,EMP0161,Paris,Full-time,45000.0,5.0,LinkedIn,False,False,False,False,False
+EMP0093,Arthur,Garnier,Male,1993-06-06,2019-12-16,2021-04-14,Customer Support,Support Team Lead,EMP0057,Remote,Full-time,50000.0,2.0,Indeed,False,False,False,False,False
+EMP0094,Louis,Garnier,Male,1964-08-12,2023-09-29,,Product,Product Manager,EMP0254,Paris,Full-time,42000.0,4.0,Indeed,False,False,False,False,False
+EMP0095,Sofia,Andre,Male,1984-12-28,2025-03-28,,Marketing,Marketing Specialist,EMP0361,Marseille,Fixed-term,83000.0,4.0,Campus Recruitment,False,False,False,False,False
+EMP0096,Paul,Faure,Female,1987-09-20,2021-12-31,2023-10-11,Product,Product Manager,EMP0370,Paris,Full-time,72000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0097,Leo,Bernard,Female,1997-08-31,2024-12-12,,Sales,Sales Manager,EMP0168,Paris,Full-time,91000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0098,Arthur,Garcia,Female,1984-05-30,2025-12-05,,Sales,Account Executive,EMP0198,Paris,Full-time,42000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0099,Chloe,Chevalier,Female,1987-09-02,2025-08-26,,Human Resources,Talent Acquisition Specialist,EMP0308,Paris,Full-time,48000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0100,Emma,Lefebvre,Female,1998-08-20,2020-05-06,2024-10-11,Finance,Financial Analyst,EMP0352,Lyon,Full-time,84000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0101,Sarah,Richard,Male,1988-02-01,2024-02-27,,Marketing,Brand Manager,,Bordeaux,Full-time,36000.0,1.0,Employee Referral,False,False,False,False,False
+EMP0102,Sarah,Chevalier,Male,1969-06-30,2023-01-22,2025-09-02,Information Technology,IT Support Specialist,EMP0284,Paris,Full-time,49000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0103,Chloe,Moreau,Female,1977-05-24,2020-04-12,,Customer Support,Customer Support Specialist,EMP0438,Paris,Full-time,83000.0,3.0,Company Website,False,False,False,False,False
+EMP0104,Anna,Perrin,Male,1966-10-05,2020-09-18,,Finance,Finance Manager,EMP0439,Lille,Full-time,79000.0,3.0,Company Website,False,False,False,False,False
+EMP0105,Maya,Bernard,Female,2002-01-25,2022-07-18,2023-03-04,Sales,Account Executive,EMP0431,Paris,Full-time,62000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0106,Sofia,Durand,Male,1994-06-29,2022-03-21,2022-12-20,Sales,Business Development Representative,EMP0481,Marseille,Part-time,58000.0,4.0,Recruitment Agency,False,False,False,False,False
+EMP0107,Louis,Guerin,Male,2000-06-01,2024-08-15,2024-12-14,Finance,Payroll Specialist,EMP0092,Remote,Full-time,62000.0,3.0,Indeed,False,False,False,False,False
+EMP0108,Sofia,Faure,Male,1974-03-29,2024-11-16,,Information Technology,Data Analyst,EMP0346,Paris,Full-time,73000.0,2.0,Company Website,False,False,False,False,False
+EMP0109,Lina,Clement,Male,1994-09-05,2020-01-23,,Information Technology,IT Support Specialist,EMP0054,Lille,Full-time,87000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0110,Chloe,Clement,Male,1995-03-01,2022-06-24,,Finance,Financial Analyst,EMP0268,Marseille,Full-time,71000.0,3.0,Indeed,False,False,False,False,False
+EMP0111,Chloe,Robert,Female,1961-08-20,2023-10-01,,Information Technology,Software Engineer,EMP0044,Paris,Full-time,61000.0,3.0,Campus Recruitment,False,False,False,False,False
+EMP0112,Elena,Chevalier,Male,1963-05-21,2020-02-19,,Marketing,Content Manager,EMP0203,Bordeaux,Full-time,38000.0,3.0,Indeed,False,False,False,False,False
+EMP0113,Juliette,Francois,Male,1981-04-23,2019-06-28,,Product,Product Owner,EMP0303,Lille,Full-time,44000.0,3.0,Company Website,False,False,False,False,False
+EMP0114,Juliette,Blanc,Female,1999-07-12,2021-03-05,,Sales,Sales Manager,,Lille,Full-time,93000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0115,Camille,Roux,Female,1993-04-20,2019-08-02,,Sales,Sales Manager,EMP0457,Bordeaux,Fixed-term,47000.0,4.0,Recruitment Agency,False,False,False,False,False
+EMP0116,Ines,Thomas,Male,1979-12-02,2020-01-11,,Customer Support,Customer Success Manager,,Paris,Fixed-term,55000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0117,Elena,Fournier,Female,1990-01-29,2022-07-29,,Operations,Process Specialist,EMP0500,Marseille,Full-time,75000.0,2.0,Company Website,False,False,False,False,False
+EMP0118,Lucas,Dubois,Male,1973-05-31,2019-11-21,2022-07-21,Sales,Sales Operations Analyst,EMP0103,Marseille,Full-time,47000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0119,Gabriel,Garcia,Male,1969-12-11,2025-12-26,,Customer Support,Customer Support Specialist,EMP0207,Marseille,Full-time,67000.0,4.0,Indeed,False,False,False,False,False
+EMP0120,Manon,Andre,Female,1976-10-20,2021-09-12,,Marketing,Marketing Specialist,EMP0430,Paris,Internship,63000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0121,Amir,Mercier,Female,1993-06-28,2024-04-09,2025-08-08,Information Technology,Data Analyst,EMP0256,Paris,Part-time,,4.0,Employee Referral,False,False,True,False,False
+EMP0122,Elena,Chevalier,Male,1975-09-16,2022-12-14,,Customer Support,Customer Success Manager,EMP0366,Paris,Internship,40000.0,2.0,Employee Referral,False,False,False,False,False
+EMP0123,Sofia,Durand,Female,1963-10-05,2021-04-05,2022-08-16,Information Technology,Data Analyst,EMP0304,Paris,Full-time,60000.0,1.0,Company Website,False,False,False,False,False
+EMP0124,Sarah,Richard,Male,1989-10-11,2019-07-15,,Information Technology,Systems Administrator,EMP0405,Marseille,Full-time,57000.0,5.0,Employee Referral,False,False,False,False,False
+EMP0125,Sarah,Petit,Male,1983-12-05,2023-02-13,,Operations,Operations Analyst,EMP0483,Paris,Full-time,83000.0,3.0,Indeed,False,False,False,False,False
+EMP0126,Jules,Moreau,Female,1998-03-24,2022-04-25,,Finance,Financial Analyst,EMP0244,Paris,Full-time,89000.0,4.0,Company Website,False,False,False,False,False
+EMP0127,Amir,Faure,Female,1974-05-09,2023-07-22,,Product,UX Designer,EMP0487,Paris,Full-time,30000.0,2.0,Company Website,False,False,False,False,False
+EMP0128,Sofia,Moreau,Female,2000-05-13,2025-05-12,2025-09-18,Product,Product Analyst,EMP0249,Remote,Full-time,63000.0,3.0,Indeed,False,False,False,False,False
+EMP0129,Noah,Laurent,Male,2004-10-08,2019-04-17,,Sales,Sales Operations Analyst,EMP0076,Paris,Full-time,75000.0,3.0,Company Website,False,False,False,False,False
+EMP0130,Adam,Michel,Male,2000-07-21,2020-07-09,,Finance,Financial Analyst,EMP0056,Lyon,Internship,93000.0,,Company Website,False,False,False,False,False
+EMP0131,Lea,Francois,Non-binary,1974-02-17,2022-04-04,,Operations,Operations Manager,EMP0251,Paris,Full-time,62000.0,2.0,Company Website,False,False,False,False,False
+EMP0132,Elena,Boyer,Prefer not to say,1993-02-04,2024-07-16,2025-07-24,Sales,Sales Operations Analyst,EMP0322,Lyon,Full-time,32000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0133,Maxime,Chevalier,Female,1966-08-13,2023-08-05,,Finance,Accountant,,Bordeaux,Full-time,63000.0,2.0,Employee Referral,False,False,False,False,False
+EMP0134,Manon,Perrin,Male,1964-12-20,2020-06-12,,Customer Support,Customer Success Manager,EMP0378,Lille,Full-time,91000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0135,Chloe,Richard,Female,1984-08-15,2021-10-23,2025-02-22,Finance,Finance Manager,EMP0035,Lille,Full-time,39000.0,5.0,Employee Referral,False,False,False,False,False
+EMP0136,Sofia,Martin,Male,1967-04-15,2025-04-27,2025-08-02,Human Resources,HR Business Partner,EMP0014,Lille,Full-time,79000.0,3.0,Indeed,False,False,False,False,False
+EMP0137,Maya,Garcia,Male,1987-02-07,2025-02-12,,Sales,Sales Operations Analyst,,Lyon,Full-time,33000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0138,Manon,Andre,Female,1988-01-16,2022-10-25,,Customer Support,Customer Support Specialist,EMP0348,Paris,Internship,55000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0139,Leo,Richard,Female,1982-03-29,2024-03-25,2025-09-26,Finance,Finance Manager,EMP0156,Remote,Fixed-term,56000.0,,Recruitment Agency,False,False,False,False,False
+EMP0140,Maya,Dubois,Male,2004-09-13,2022-07-04,2023-08-24,Product,Product Analyst,EMP0050,Lyon,Fixed-term,34000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0141,Ines,Michel,Female,2002-03-21,2019-07-19,2025-05-05,Information Technology,Software Engineer,EMP0339,Paris,Full-time,46000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0142,Adam,Blanc,Female,1992-07-10,2025-05-24,,Sales,Account Executive,EMP0393,Paris,Full-time,47000.0,,Company Website,False,False,False,False,False
+EMP0143,Lucas,Robert,Female,1990-06-03,2020-02-01,,Sales,Business Development Representative,EMP0239,Bordeaux,Full-time,55000.0,2.0,Indeed,False,False,False,False,False
+EMP0144,Sarah,Girard,Male,1972-07-16,2024-10-28,,Information Technology,Systems Administrator,EMP0339,Marseille,Full-time,78000.0,3.0,Campus Recruitment,False,False,False,False,False
+EMP0145,Elena,Faure,Male,1961-06-29,2022-05-12,,Information Technology,Software Engineer,EMP0259,Lyon,Internship,81000.0,4.0,Indeed,False,False,False,False,False
+EMP0146,Chloe,Legrand,Male,1980-05-31,2021-12-23,,Operations,Operations Manager,EMP0176,Paris,Full-time,70000.0,4.0,Indeed,False,False,False,False,False
+EMP0147,Yasmine,Boyer,Female,1988-02-22,2020-03-26,2022-12-14,Sales,Account Executive,EMP0277,Marseille,Full-time,69000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0148,Ethan,Michel,Male,1989-02-28,2024-10-25,,Product,UX Designer,EMP0488,Marseille,Full-time,59000.0,3.0,Campus Recruitment,False,False,False,False,False
+EMP0149,Elena,Fournier,Female,1985-01-11,2021-02-26,,Sales,Business Development Representative,EMP0221,Lyon,Internship,47000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0150,Amir,Francois,Male,1984-07-13,2025-04-14,,Information Technology,IT Support Specialist,,Paris,Full-time,54000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0151,Anna,Andre,Female,1967-02-02,2022-03-24,,Information Technology,Data Analyst,EMP0231,Paris,Full-time,42000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0152,Elena,Fournier,Male,1981-06-19,2025-11-26,,Information Technology,Software Engineer,EMP0193,Marseille,Full-time,32000.0,3.0,Indeed,False,False,False,False,False
+EMP0153,Sarah,Laurent,Non-binary,1974-03-03,2020-07-17,2023-11-16,Sales,Account Executive,EMP0019,Lille,Fixed-term,41000.0,,Employee Referral,False,False,False,False,False
+EMP0154,Nathan,Morin,Male,1980-10-31,2020-01-02,,Sales,Account Executive,EMP0286,Remote,Fixed-term,40000.0,4.0,Recruitment Agency,False,False,False,False,False
+EMP0155,Hugo,Morin,Prefer not to say,1976-09-18,2023-06-15,,Product,UX Designer,EMP0400,Paris,Fixed-term,29000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0156,Camille,Guerin,Male,1972-01-15,2025-02-03,,Customer Support,Customer Support Specialist,EMP0362,Paris,Full-time,39000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0157,Adam,Petit,Male,1977-04-30,2022-10-12,,Finance,Accountant,EMP0221,Remote,Fixed-term,63000.0,2.0,Company Website,False,False,False,False,False
+EMP0158,Lina,Martin,Female,1982-04-03,2024-05-09,,Human Resources,Talent Acquisition Specialist,EMP0367,Marseille,Full-time,50000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0159,Hugo,Faure,Female,2001-10-02,2021-08-25,2022-07-23,Information Technology,Data Analyst,EMP0392,Paris,Full-time,75000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0160,Amir,Andre,Female,1971-12-25,2021-06-23,,Sales,Sales Manager,EMP0346,Bordeaux,Internship,75000.0,5.0,Employee Referral,False,False,False,False,False
+EMP0161,Leo,Girard,Male,1967-05-06,2025-09-06,,Sales,Sales Manager,EMP0284,Lyon,Full-time,36000.0,4.0,Recruitment Agency,False,False,False,False,False
+EMP0162,Maya,Robert,Female,1999-08-22,2020-09-05,2025-09-18,Finance,Payroll Specialist,EMP0293,Lyon,Full-time,62000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0163,Arthur,Guerin,Female,1987-08-25,2019-08-25,,Operations,Operations Analyst,EMP0288,Lyon,Part-time,67000.0,2.0,Company Website,False,False,False,False,False
+EMP0164,Paul,Faure,Male,1966-03-11,2019-09-04,,Product,Product Owner,EMP0260,Paris,Full-time,37000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0165,Nathan,Andre,Male,1993-11-12,2023-04-16,,Information Technology,Systems Administrator,EMP0135,Lyon,Full-time,72000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0166,Maya,Michel,Male,1962-01-14,2021-07-01,,Product,Product Analyst,EMP0498,Paris,Full-time,53000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0167,Maya,Blanc,Non-binary,1997-08-11,2020-04-07,2024-03-19,Marketing,Marketing Specialist,EMP0347,Paris,Fixed-term,33000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0168,Anna,Boyer,Male,1981-01-08,2019-07-01,,Sales,Business Development Representative,EMP0146,Lyon,Full-time,95000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0169,Paul,Morin,Male,1972-11-07,2022-08-06,,Product,Product Analyst,EMP0015,Marseille,Full-time,65000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0170,Chloe,Laurent,Prefer not to say,1964-03-16,2023-10-16,,Product,Product Owner,EMP0066,Paris,Full-time,49000.0,3.0,Company Website,False,False,False,False,False
+EMP0171,Ethan,Girard,Male,1980-03-20,2025-01-12,,Information Technology,IT Support Specialist,EMP0179,Paris,Part-time,66000.0,,Recruitment Agency,False,False,False,False,False
+EMP0172,Adam,Blanc,Male,1967-02-03,2021-11-10,,Product,Product Manager,EMP0299,Lille,Full-time,41000.0,3.0,Company Website,False,False,False,False,False
+EMP0173,Paul,Petit,Male,1979-06-21,2021-02-09,,Sales,Sales Operations Analyst,EMP0457,Lille,Full-time,29000.0,5.0,Campus Recruitment,False,False,False,False,False
+EMP0174,Camille,Michel,Male,1995-08-01,2025-10-11,,Product,Product Owner,EMP0195,Lyon,Full-time,64000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0175,Camille,Andre,Female,1988-09-23,2024-04-07,,Product,Product Owner,EMP0177,Paris,Full-time,43000.0,2.0,Indeed,False,False,False,False,False
+EMP0176,Theo,Boyer,Female,1994-01-28,2021-03-14,,Sales,Sales Operations Analyst,,Lyon,Full-time,51000.0,4.0,Campus Recruitment,False,False,False,False,False
+EMP0177,Maxime,Clement,Male,1976-07-05,2022-12-13,2025-12-07,Product,Product Manager,EMP0029,Bordeaux,Full-time,30000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0178,Anna,Blanc,Female,1980-10-05,2023-08-17,2025-08-21,Human Resources,HR Business Partner,EMP0127,Marseille,Full-time,32000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0179,Adam,Garcia,Male,1996-11-25,2019-03-06,2025-08-10,Human Resources,HRIS Specialist,EMP0160,Paris,Full-time,29000.0,4.0,Campus Recruitment,False,False,False,False,False
+EMP0180,Ines,Roux,Male,1981-08-14,2020-01-30,,Information Technology,IT Support Specialist,EMP0467,Remote,Part-time,55000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0181,Lucas,Faure,Male,1967-03-26,2021-07-14,,Marketing,Marketing Specialist,EMP0445,Marseille,Full-time,53000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0182,Louis,Durand,Female,1998-12-05,2019-12-05,,Marketing,Brand Manager,EMP0173,Paris,Internship,88000.0,5.0,Campus Recruitment,False,False,False,False,False
+EMP0183,Lina,Robert,Male,1985-02-25,2019-11-01,,Customer Support,Support Team Lead,EMP0276,Bordeaux,Full-time,49000.0,,Recruitment Agency,False,False,False,False,False
+EMP0184,Juliette,Guerin,Male,1981-07-28,2019-11-12,,Sales,Account Executive,EMP0236,Lyon,Full-time,54000.0,4.0,Indeed,False,False,False,False,False
+EMP0185,Alice,Faure,Female,1980-10-28,2022-11-17,2025-07-29,Customer Support,Customer Success Manager,EMP0217,Bordeaux,Full-time,55000.0,4.0,Campus Recruitment,False,False,False,False,False
+EMP0186,Gabriel,Francois,Female,1991-12-03,2024-01-20,,Sales,Sales Manager,EMP0462,Marseille,Full-time,53000.0,4.0,Indeed,False,False,False,False,False
+EMP0187,Gabriel,Roux,Male,1994-02-02,2019-12-03,,Operations,Project Coordinator,EMP0011,Bordeaux,Full-time,35000.0,1.0,LinkedIn,False,False,False,False,False
+EMP0188,Noah,Francois,Male,1998-08-31,2020-02-23,2022-06-29,Sales,Business Development Representative,EMP0302,Lille,Full-time,52000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0189,Adam,Lefebvre,Male,1994-10-16,2019-02-20,,Operations,Operations Manager,EMP0163,Paris,Full-time,44000.0,3.0,Campus Recruitment,False,False,False,False,False
+EMP0190,Louis,Boyer,Female,1973-02-02,2022-05-18,,Human Resources,HR Business Partner,EMP0200,Lyon,Full-time,33000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0191,Sarah,Garcia,Prefer not to say,1972-02-26,2021-03-11,,Information Technology,IT Support Specialist,EMP0051,Paris,Full-time,82000.0,3.0,Indeed,False,False,False,False,False
+EMP0192,Lina,Francois,Female,1978-01-07,2025-10-06,,Sales,Sales Manager,EMP0052,Paris,Full-time,77000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0193,Alice,Boyer,Non-binary,1995-04-02,2022-02-22,,Information Technology,Systems Administrator,EMP0106,Remote,Full-time,40000.0,4.0,Campus Recruitment,False,False,False,False,False
+EMP0194,Gabriel,Dubois,Female,1986-02-19,2021-05-08,,Customer Support,Customer Success Manager,EMP0258,Marseille,Fixed-term,73000.0,2.0,Company Website,False,False,False,False,False
+EMP0195,Jules,Andre,Male,1966-08-20,2023-09-30,,Sales,Account Executive,EMP0342,Bordeaux,Full-time,90000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0196,Sofia,Clement,Female,1967-08-16,2023-01-12,,Finance,Payroll Specialist,EMP0315,Remote,Full-time,69000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0197,Louis,Roux,Female,1998-08-14,2022-09-20,,Finance,Finance Manager,EMP0497,Paris,Full-time,65000.0,4.0,Company Website,False,False,False,False,False
+EMP0198,Paul,Robert,Female,1973-07-10,2025-08-07,,Information Technology,Data Analyst,EMP0255,Paris,Full-time,92000.0,2.0,Employee Referral,False,False,False,False,False
+EMP0199,Elena,Petit,Female,2003-04-29,2024-02-09,,Information Technology,Software Engineer,EMP0499,Lille,Full-time,33000.0,2.0,Employee Referral,False,False,False,False,False
+EMP0200,Maya,Dubois,Male,1974-09-29,2020-03-23,,Product,Product Owner,EMP0431,Marseille,Full-time,50000.0,3.0,Indeed,False,False,False,False,False
+EMP0201,Lea,Durand,Male,1998-10-08,2021-02-02,,Finance,Business Development Representative,EMP0110,Bordeaux,Fixed-term,57000.0,1.0,Employee Referral,False,False,False,False,False
+EMP0202,Sarah,Blanc,Female,1976-10-09,2019-09-14,,Information Technology,Systems Administrator,EMP0025,Marseille,Full-time,61000.0,,Indeed,False,False,False,False,False
+EMP0203,Chloe,Simon,Male,2001-01-28,2025-08-01,2025-11-21,Marketing,Marketing Specialist,EMP0294,Paris,Full-time,69000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0204,Elena,Morin,Female,1972-09-06,2020-04-24,2024-06-12,Sales,Sales Manager,EMP0116,Lyon,Full-time,40000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0205,Maxime,Lefebvre,Female,1976-10-13,2024-06-28,,Information Technology,Systems Administrator,EMP0491,Paris,Full-time,29000.0,2.0,Employee Referral,False,False,False,False,False
+EMP0206,Ethan,Laurent,Female,1999-10-27,2024-07-07,,Sales,Sales Manager,EMP0433,Bordeaux,Full-time,48000.0,3.0,Company Website,False,False,False,False,False
+EMP0207,Maxime,Chevalier,Female,2004-06-08,2025-05-05,,Sales,Account Executive,EMP0304,Bordeaux,Full-time,83000.0,3.0,Company Website,False,False,False,False,False
+EMP0208,Arthur,Garnier,Male,1998-02-21,2023-12-13,,Finance,Financial Analyst,EMP0035,Lyon,Full-time,95000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0209,Noah,Robert,Male,1981-04-04,2020-04-25,,Information Technology,IT Support Specialist,EMP0272,Bordeaux,Full-time,69000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0210,Manon,Perrin,Female,1985-03-20,2019-09-01,,Marketing,Marketing Specialist,EMP0108,Paris,Internship,66000.0,5.0,LinkedIn,False,False,False,False,False
+EMP0211,Amir,Legrand,Female,1984-11-17,2023-08-13,,Customer Support,Support Team Lead,EMP0040,Paris,Fixed-term,76000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0212,Paul,Moreau,Female,1984-02-09,2020-08-05,,Marketing,Digital Marketing Analyst,EMP0155,Lyon,Full-time,80000.0,3.0,Company Website,False,False,False,False,False
+EMP0213,Yasmine,Thomas,Male,1960-03-22,2024-06-22,,Customer Support,Support Team Lead,EMP0154,Paris,Full-time,71000.0,4.0,Campus Recruitment,False,False,False,False,False
+EMP0214,Sarah,Perrin,Male,2004-05-19,2023-10-26,,Information Technology,Software Engineer,EMP0277,Paris,Full-time,66000.0,3.0,Indeed,False,False,False,False,False
+EMP0215,Gabriel,Richard,Prefer not to say,1999-08-04,2024-02-26,2024-11-03,Sales,Business Development Representative,EMP0213,Paris,Full-time,89000.0,4.0,Campus Recruitment,False,False,False,False,False
+EMP0216,Jules,Faure,Male,1993-05-11,2023-01-16,,Marketing,Marketing Specialist,EMP0320,Marseille,Full-time,77000.0,4.0,Indeed,False,False,False,False,False
+EMP0217,Yasmine,Garcia,Female,1966-12-28,2019-01-05,,Finance,Accountant,EMP0344,Lyon,Full-time,75000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0218,Sofia,Clement,Female,1969-03-10,2021-07-26,,Finance,Accountant,EMP0093,Paris,Full-time,82000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0219,Lea,Thomas,Female,1999-06-26,2025-04-26,2025-09-05,Information Technology,Software Engineer,,Paris,Full-time,69000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0220,Noah,Blanc,Female,1994-06-14,2020-05-19,,Information Technology,Data Analyst,EMP0265,Bordeaux,Part-time,71000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0221,Juliette,Dubois,Male,1987-01-23,2019-04-20,,Information Technology,Systems Administrator,EMP0296,Paris,Full-time,71000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0222,Lina,Garcia,Prefer not to say,1966-05-15,2021-09-14,,Sales,Business Development Representative,EMP0339,Lyon,Internship,37000.0,4.0,Recruitment Agency,False,False,False,False,False
+EMP0223,Manon,Laurent,Female,1966-07-19,2020-12-08,,Human Resources,HR Business Partner,,Lyon,Full-time,32000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0224,Ines,Mercier,Female,1973-09-12,2023-07-06,2025-04-05,Information Technology,Software Engineer,EMP0240,Paris,Full-time,82000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0225,Paul,Clement,Female,1981-05-29,2023-11-27,,Human Resources,HRIS Specialist,EMP0327,Paris,Full-time,69000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0226,Paul,Chevalier,Female,1974-09-12,2020-07-16,,Sales,Business Development Representative,EMP0315,Bordeaux,Full-time,45000.0,3.0,Company Website,False,False,False,False,False
+EMP0227,Theo,Roux,Female,1962-08-19,2020-04-28,,Information Technology,Data Analyst,EMP0465,Paris,Full-time,93000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0228,Yasmine,Garnier,Male,1982-11-20,2025-05-10,2025-09-17,Operations,Operations Analyst,EMP0290,Paris,Full-time,78000.0,1.0,LinkedIn,False,False,False,False,False
+EMP0229,Louis,Simon,Prefer not to say,1973-06-18,2024-04-16,,Finance,Accountant,EMP0031,Paris,Full-time,76000.0,4.0,Company Website,False,False,False,False,False
+EMP0230,Lucas,Lefebvre,Female,1966-12-27,2022-08-03,,Marketing,Marketing Specialist,EMP0187,Lille,Full-time,43000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0231,Noah,Dubois,Male,1987-11-15,2022-03-02,,Information Technology,Systems Administrator,EMP0124,Paris,Full-time,66000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0232,Ethan,Michel,Male,1977-07-13,2024-07-13,,Operations,Operations Analyst,EMP0351,Remote,Part-time,90000.0,1.0,LinkedIn,False,False,False,False,False
+EMP0233,Lucas,Robert,Male,1993-10-03,2019-01-06,,Customer Support,Support Team Lead,EMP0433,Paris,Full-time,44000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0234,Maxime,Lefebvre,Female,1997-01-21,2019-06-29,,Operations,Operations Analyst,EMP0164,Lyon,Internship,34000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0235,Sarah,Roux,Female,1971-09-23,2019-09-13,,Information Technology,Data Analyst,EMP0467,Paris,Full-time,75000.0,4.0,Company Website,False,False,False,False,False
+EMP0236,Lea,Roux,Female,1969-10-10,2021-04-10,2025-11-02,Finance,Finance Manager,EMP0105,Lyon,Full-time,64000.0,,Employee Referral,False,False,False,False,False
+EMP0237,Louis,Michel,Male,1987-04-17,2020-05-06,2025-02-12,Customer Support,Customer Success Manager,EMP0137,Lyon,Full-time,50000.0,2.0,Company Website,False,False,False,False,False
+EMP0238,Juliette,Francois,Female,1975-08-07,2022-05-09,,Human Resources,HRIS Specialist,EMP0331,Paris,Full-time,45000.0,3.0,Company Website,False,False,False,False,False
+EMP0239,Camille,Morin,Male,1979-12-10,2019-09-10,,Finance,Financial Analyst,EMP0352,Paris,Full-time,71000.0,3.0,Indeed,False,False,False,False,False
+EMP0240,Anna,Mercier,Male,1971-07-22,2019-09-22,2024-12-10,Finance,Payroll Specialist,EMP0208,Bordeaux,Part-time,91000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0241,Lucas,Blanc,Female,1994-05-03,2023-06-06,,Operations,Operations Manager,EMP0077,Marseille,Full-time,47000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0242,Sofia,Francois,Female,2002-12-22,2024-08-05,,Human Resources,HR Generalist,EMP0126,Remote,Full-time,87000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0243,Alice,Perrin,Male,2003-06-25,2023-01-10,,Information Technology,Data Analyst,EMP0159,Paris,Full-time,30000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0244,Lucas,Chevalier,Female,1980-11-18,2024-04-16,,Product,Product Analyst,EMP0287,Lyon,Full-time,83000.0,5.0,LinkedIn,False,False,False,False,False
+EMP0245,Elena,Michel,Male,1975-08-02,2023-05-10,,Finance,Accountant,,Lyon,Part-time,89000.0,1.0,Indeed,False,False,False,False,False
+EMP0246,Theo,Martin,Female,2004-02-28,2021-02-10,,Sales,Business Development Representative,EMP0464,Lille,Full-time,68000.0,1.0,LinkedIn,False,False,False,False,False
+EMP0247,Anna,Robert,Male,1990-07-27,2021-04-05,,Operations,Operations Analyst,EMP0082,Lille,Fixed-term,29000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0248,Paul,Garcia,Male,1993-07-07,2023-02-03,,Operations,Process Specialist,EMP0015,Marseille,Full-time,50000.0,,Employee Referral,False,False,False,False,False
+EMP0249,Paul,Martin,Male,1992-01-05,2020-12-14,,Information Technology,Systems Administrator,EMP0412,Lille,Full-time,74000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0250,Sarah,Richard,Female,1979-10-26,2025-05-13,2025-10-31,Marketing,Marketing Specialist,EMP0282,Bordeaux,Full-time,33000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0251,Maya,Boyer,Male,1983-10-17,2022-10-07,,Information Technology,Systems Administrator,EMP0437,Remote,Full-time,76000.0,2.0,Company Website,False,False,False,False,False
+EMP0252,Louis,Richard,Female,1993-12-22,2023-08-23,,Information Technology,Systems Administrator,EMP0370,Paris,Part-time,67000.0,4.0,Company Website,False,False,False,False,False
+EMP0253,Leo,Thomas,Female,1988-08-04,2019-05-17,,Information Technology,Data Analyst,EMP0011,Lyon,Full-time,39000.0,2.0,Recruitment Agency,False,False,False,False,False
+EMP0254,Lea,Garcia,Male,1962-10-12,2025-11-18,,Sales,Business Development Representative,EMP0460,Marseille,Full-time,32000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0255,Maxime,Clement,Male,1964-06-14,2022-05-03,,Sales,Sales Operations Analyst,EMP0309,Paris,Full-time,28000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0256,Camille,Thomas,Male,1986-03-07,2019-04-16,,Product,Product Owner,EMP0033,Paris,Full-time,60000.0,5.0,Company Website,False,False,False,False,False
+EMP0257,Elena,Clement,Female,1999-12-29,2023-04-12,,Human Resources,HR Generalist,,Paris,Full-time,66000.0,2.0,Company Website,False,False,False,False,False
+EMP0258,Ethan,Clement,Male,1997-02-20,2022-11-09,,Product,Product Owner,EMP0187,Lyon,Full-time,83000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0259,Noah,Robert,Male,1967-01-31,2021-08-23,,Sales,Account Executive,EMP0454,Remote,Full-time,63000.0,3.0,Indeed,False,False,False,False,False
+EMP0260,Sofia,Robert,Female,1979-01-04,2024-01-14,2024-10-01,Operations,Project Coordinator,EMP0483,Paris,Full-time,57000.0,,Campus Recruitment,False,False,False,False,False
+EMP0261,Juliette,Garcia,Male,1989-04-04,2019-10-02,2024-06-14,Customer Support,Customer Support Specialist,EMP0432,Paris,Fixed-term,75000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0262,Jules,Moreau,Male,1968-12-27,2020-08-30,,Product,Product Owner,EMP0058,Marseille,Full-time,64000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0263,Leo,Simon,Female,1963-05-12,2025-06-01,,Finance,Accountant,EMP0257,Paris,Full-time,55000.0,3.0,Indeed,False,False,False,False,False
+EMP0264,Hugo,Garnier,Male,1993-05-31,2024-04-30,,Human Resources,HRIS Specialist,,Paris,Full-time,61000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0265,Paul,Fournier,Female,1988-10-14,2023-12-20,,Information Technology,Data Analyst,EMP0425,Bordeaux,Full-time,42000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0266,Lea,Perrin,Male,1965-11-20,2024-10-11,,Information Technology,IT Support Specialist,EMP0397,Bordeaux,Full-time,87000.0,1.0,Recruitment Agency,False,False,False,False,False
+EMP0267,Alice,Dubois,Female,1992-04-30,2021-10-18,2022-04-29,Operations,Project Coordinator,,Lyon,Part-time,71000.0,2.0,Employee Referral,False,False,False,False,False
+EMP0268,Lucas,Richard,Male,1991-05-18,2024-01-02,2025-07-30,Information Technology,IT Support Specialist,EMP0453,Lille,Full-time,34000.0,1.0,Company Website,False,False,False,False,False
+EMP0269,Chloe,Faure,Male,1984-02-21,2021-07-11,,Marketing,Content Manager,EMP0308,Marseille,Fixed-term,74000.0,3.0,Campus Recruitment,False,False,False,False,False
+EMP0270,Lea,Roux,Male,1987-05-28,2019-02-04,,Operations,Project Coordinator,EMP0414,Marseille,Full-time,85000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0271,Gabriel,Laurent,Prefer not to say,1969-03-06,2025-12-29,,Human Resources,HR Generalist,EMP0427,Lyon,Internship,66000.0,4.0,Company Website,False,False,False,False,False
+EMP0272,Amir,Dubois,Female,1989-03-03,2022-10-09,,Customer Support,Customer Support Specialist,EMP0200,Bordeaux,Full-time,48000.0,2.0,Recruitment Agency,False,False,False,False,False
+EMP0273,Ines,Boyer,Male,1988-09-02,2025-09-23,,Operations,Operations Analyst,EMP0381,Lyon,Full-time,45000.0,3.0,Campus Recruitment,False,False,False,False,False
+EMP0274,Manon,Laurent,Female,1990-10-14,2025-06-01,,Operations,Operations Manager,EMP0217,Lille,Full-time,89000.0,4.0,Company Website,False,False,False,False,False
+EMP0275,Sarah,Faure,Female,2002-03-27,2025-04-05,2025-07-28,Finance,Financial Analyst,EMP0055,Paris,Part-time,40000.0,4.0,Company Website,False,False,False,False,False
+EMP0276,Lucas,Garnier,Male,1987-07-20,2021-07-03,,Sales,Account Executive,EMP0497,Lyon,Full-time,59000.0,2.0,Indeed,False,False,False,False,False
+EMP0277,Lina,Perrin,Female,1994-03-29,2021-03-07,,Sales,Sales Operations Analyst,EMP0210,Paris,Fixed-term,94000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0278,Amir,Richard,Prefer not to say,2003-09-29,2021-01-08,,Information Technology,IT Support Specialist,EMP0302,Lyon,Full-time,58000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0279,Alice,Perrin,Prefer not to say,1998-07-10,2019-12-27,2025-02-04,Sales,Business Development Representative,EMP0274,Bordeaux,Full-time,41000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0280,Emma,Legrand,Male,1982-04-28,2024-12-15,2025-03-17,Information Technology,Software Engineer,EMP0486,Paris,Full-time,62000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0281,Nathan,Morin,Male,1990-04-23,2022-04-06,,Sales,Sales Operations Analyst,EMP0280,Paris,Full-time,61000.0,4.0,Campus Recruitment,False,False,False,False,False
+EMP0282,Ines,Perrin,Female,1971-10-09,2021-07-07,,Information Technology,Data Analyst,EMP0350,Bordeaux,Full-time,76000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0283,Theo,Guerin,Female,1969-09-12,2025-12-27,,Marketing,Content Manager,EMP0143,Paris,Full-time,53000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0284,Paul,Blanc,Female,1969-01-21,2019-02-08,,Marketing,Marketing Specialist,EMP0480,Paris,Full-time,84000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0285,Ethan,Fournier,Male,1977-12-02,2020-03-11,,Operations,Operations Manager,EMP0244,Marseille,Internship,55000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0286,Amir,Girard,Female,1960-03-30,2024-05-22,,Human Resources,HR Generalist,EMP0421,Bordeaux,Full-time,61000.0,5.0,Indeed,False,False,False,False,False
+EMP0287,Yasmine,Laurent,Prefer not to say,1980-09-26,2020-02-19,,Sales,Business Development Representative,EMP0331,Bordeaux,Full-time,82000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0288,Arthur,Perrin,Male,1970-05-25,2022-07-04,,Finance,Payroll Specialist,,Remote,Full-time,72000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0289,Elena,Garnier,Female,1968-05-03,2022-01-03,,Information Technology,Systems Administrator,EMP0431,Bordeaux,Full-time,59000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0290,Maya,Richard,Male,1965-04-05,2020-11-14,2025-01-07,Product,Product Owner,EMP0410,Bordeaux,Full-time,60000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0291,Elena,Garnier,Female,2003-05-04,2025-11-09,,Product,Product Analyst,,Remote,Full-time,46000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0292,Maxime,Andre,Male,1968-07-17,2022-10-17,,Sales,Account Executive,EMP0404,Paris,Full-time,71000.0,2.0,Indeed,False,False,False,False,False
+EMP0293,Lucas,Girard,Male,2002-02-06,2020-10-04,,Customer Support,Customer Support Specialist,EMP0130,Lyon,Full-time,44000.0,,Employee Referral,False,False,False,False,False
+EMP0294,Theo,Boyer,Female,1981-01-30,2023-03-31,,Human Resources,HR Generalist,EMP0159,Paris,Full-time,61000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0295,Sofia,Clement,Male,1960-01-06,2023-08-16,2025-05-29,Customer Support,Customer Success Manager,EMP0359,Remote,Internship,88000.0,3.0,Indeed,False,False,False,False,False
+EMP0296,Maya,Petit,Female,1979-12-31,2023-01-28,,Customer Support,Customer Support Specialist,EMP0416,Bordeaux,Full-time,76000.0,3.0,Indeed,False,False,False,False,False
+EMP0297,Paul,Boyer,Female,1986-03-12,2021-06-27,2023-09-22,Sales,Sales Operations Analyst,EMP0274,Paris,Full-time,61000.0,4.0,Recruitment Agency,False,False,False,False,False
+EMP0298,Sofia,Legrand,Male,1995-04-01,2025-11-07,,Information Technology,Software Engineer,EMP0440,Bordeaux,Full-time,79000.0,2.0,Employee Referral,False,False,False,False,False
+EMP0299,Anna,Girard,Female,1972-01-29,2024-01-20,,Product,Product Analyst,EMP0005,Marseille,Full-time,57000.0,3.0,Indeed,False,False,False,False,False
+EMP0300,Noah,Morin,Male,1971-07-08,2020-12-12,,Finance,Accountant,,Paris,Full-time,87000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0301,Ethan,Garnier,Female,2000-08-16,2022-11-05,,Operations,Project Coordinator,EMP0470,Marseille,Full-time,62000.0,4.0,Recruitment Agency,False,False,False,False,False
+EMP0302,Nathan,Girard,Unknown,1978-01-08,2025-03-17,,Information Technology,Data Analyst,EMP0047,Marseille,Full-time,37000.0,4.0,Recruitment Agency,False,False,False,False,True
+EMP0303,Hugo,Martin,Male,1997-06-14,2022-12-13,,Marketing,Brand Manager,,Paris,Full-time,56000.0,1.0,Recruitment Agency,False,False,False,False,False
+EMP0304,Arthur,Legrand,Female,1985-09-17,2019-08-20,2021-09-07,Operations,Process Specialist,EMP0153,Paris,Full-time,42000.0,3.0,Company Website,False,False,False,False,False
+EMP0305,Ines,Garcia,Male,1994-11-21,2025-04-20,,Information Technology,Data Analyst,EMP0456,Remote,Part-time,73000.0,5.0,LinkedIn,False,False,False,False,False
+EMP0306,Sofia,Michel,Male,1978-03-21,2019-08-09,2022-09-01,Marketing,Content Manager,EMP0225,Bordeaux,Fixed-term,89000.0,4.0,Company Website,False,False,False,False,False
+EMP0307,Camille,Andre,Female,1975-12-01,2021-03-03,,Product,UX Designer,EMP0451,Paris,Internship,36000.0,2.0,Company Website,False,False,False,False,False
+EMP0308,Anna,Faure,Male,1960-07-03,2025-07-20,,Information Technology,Data Analyst,EMP0330,Lyon,Full-time,50000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0309,Jules,Andre,Female,1966-07-16,2025-06-03,,Operations,Process Specialist,EMP0018,Paris,Full-time,33000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0310,Amir,Faure,Female,1989-10-10,2021-06-25,,Information Technology,Software Engineer,EMP0042,Paris,Fixed-term,60000.0,3.0,Indeed,False,False,False,False,False
+EMP0311,Ethan,Boyer,Male,1981-11-15,2022-11-18,,Product,UX Designer,EMP0482,Paris,Full-time,91000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0312,Emma,Petit,Male,1993-08-21,2024-10-18,,Sales,Sales Manager,EMP0378,Remote,Full-time,72000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0313,Maxime,Guerin,Male,1965-11-15,2025-01-12,,Information Technology,Systems Administrator,EMP0431,Marseille,Full-time,84000.0,3.0,Indeed,False,False,False,False,False
+EMP0314,Emma,Mercier,Male,1973-10-17,2019-10-23,,Human Resources,HRIS Specialist,EMP0217,Lille,Full-time,40000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0315,Amir,Boyer,Female,1996-04-13,2023-07-28,,Sales,Account Executive,EMP0420,Marseille,Full-time,71000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0316,Maxime,Clement,Male,1969-07-09,2019-10-25,,Information Technology,Software Engineer,EMP0083,Lyon,Full-time,90000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0317,Juliette,Garnier,Male,1995-01-29,2024-12-25,,Operations,Project Coordinator,EMP0260,Remote,Full-time,48000.0,4.0,Indeed,False,False,False,False,False
+EMP0318,Paul,Boyer,Female,1972-09-06,2019-02-15,,Finance,Finance Manager,EMP0216,Paris,Full-time,91000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0319,Amir,Morin,Female,1979-10-22,2024-09-30,2025-04-02,Marketing,Brand Manager,EMP0417,Marseille,Full-time,66000.0,2.0,Indeed,False,False,False,False,False
+EMP0320,Louis,Petit,Female,1966-01-16,2019-10-27,,Information Technology,Data Analyst,EMP0168,Marseille,Full-time,52000.0,4.0,Campus Recruitment,False,False,False,False,False
+EMP0321,Jules,Richard,Male,2000-06-05,2021-03-03,,Information Technology,Software Engineer,EMP0015,Paris,Full-time,66000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0322,Amir,Laurent,Female,1999-02-15,2021-06-26,,Information Technology,Systems Administrator,EMP0329,Lyon,Full-time,60000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0323,Emma,Boyer,Male,1967-05-10,2020-12-20,,Customer Support,Customer Support Specialist,EMP0323,Lille,Full-time,46000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0324,Sofia,Chevalier,Female,1996-05-06,2024-09-08,,Operations,Operations Manager,EMP0329,Paris,Full-time,88000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0325,Juliette,Blanc,Male,1986-02-08,2021-07-03,,Finance,Accountant,EMP0206,Bordeaux,Full-time,29000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0326,Lucas,Dubois,Male,1976-01-27,2020-07-28,,Sales,Sales Operations Analyst,EMP0157,Paris,Fixed-term,77000.0,5.0,LinkedIn,False,False,False,False,False
+EMP0327,Lucas,Faure,Male,1963-11-03,2021-12-18,,Marketing,Digital Marketing Analyst,EMP0043,Paris,Part-time,89000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0328,Sofia,Perrin,Female,1984-07-14,2024-11-05,,Customer Support,Customer Support Specialist,EMP0128,Lyon,Full-time,72000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0329,Manon,Perrin,Female,1979-12-30,2023-03-22,,Sales,Sales Manager,EMP0497,Lyon,Fixed-term,60000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0330,Juliette,Simon,Female,1985-03-11,2021-07-31,2025-06-07,Information Technology,Software Engineer,EMP0333,Lyon,Full-time,36000.0,3.0,Indeed,False,False,False,False,False
+EMP0331,Manon,Bernard,Female,1974-06-19,2024-05-15,,Marketing,Content Manager,EMP0434,Paris,Full-time,68000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0332,Emma,Durand,Male,1996-05-16,2021-11-23,,Marketing,Brand Manager,EMP0211,Marseille,Full-time,72000.0,3.0,Indeed,False,False,False,False,False
+EMP0333,Manon,Moreau,Female,1975-04-21,2024-04-14,,Information Technology,IT Support Specialist,EMP0164,Bordeaux,Full-time,79000.0,4.0,Indeed,False,False,False,False,False
+EMP0334,Jules,Legrand,Female,1966-03-05,2022-11-04,,Information Technology,IT Support Specialist,EMP0448,Marseille,Full-time,86000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0335,Ethan,Legrand,Male,1963-07-03,2020-12-27,,Customer Support,Customer Support Specialist,EMP0134,Lille,Full-time,72000.0,5.0,LinkedIn,False,False,False,False,False
+EMP0336,Arthur,Mercier,Male,1993-03-24,2023-11-03,,Customer Support,Support Team Lead,EMP0304,Lille,Full-time,60000.0,4.0,Recruitment Agency,False,False,False,False,False
+EMP0337,Lea,Martin,Female,1982-11-01,2025-06-17,2025-10-02,Sales,Account Executive,EMP0410,Lyon,Fixed-term,87000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0338,Camille,Moreau,Male,1993-08-23,2020-04-27,,Marketing,Brand Manager,EMP0044,Lyon,Full-time,38000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0339,Camille,Laurent,Female,1995-08-28,2025-11-11,,Operations,Project Coordinator,EMP0094,Bordeaux,Part-time,53000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0340,Sarah,Francois,Female,1970-09-07,2023-06-19,,Operations,Operations Analyst,EMP0194,Paris,Full-time,42000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0341,Paul,Lefebvre,Male,1973-01-14,2019-01-22,,Sales,Sales Operations Analyst,,Marseille,Full-time,53000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0342,Juliette,Girard,Male,1965-02-25,2024-11-04,,Product,UX Designer,,Paris,Full-time,42000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0343,Camille,Chevalier,Male,1980-10-13,2025-09-21,,Marketing,Brand Manager,EMP0486,Paris,Full-time,93000.0,2.0,Indeed,False,False,False,False,False
+EMP0344,Anna,Mercier,Male,1977-12-20,2023-06-07,,Sales,Business Development Representative,EMP0286,Paris,Full-time,47000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0345,Manon,Laurent,Female,1977-06-14,2022-02-06,,Sales,Business Development Representative,EMP0321,Remote,Full-time,62000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0346,Maya,Clement,Prefer not to say,1982-06-10,2024-10-03,,Operations,Process Specialist,EMP0046,Lille,Full-time,79000.0,,Company Website,False,False,False,False,False
+EMP0347,Arthur,Girard,Male,1983-02-17,2019-04-23,,Human Resources,HR Generalist,,Marseille,Internship,43000.0,3.0,Indeed,False,False,False,False,False
+EMP0348,Lea,Perrin,Male,1968-05-05,2021-12-14,,Sales,Business Development Representative,EMP0360,Paris,Full-time,40000.0,3.0,Indeed,False,False,False,False,False
+EMP0349,Arthur,Robert,Female,1977-11-29,2021-02-17,,Information Technology,Software Engineer,EMP0026,Paris,Full-time,84000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0350,Theo,Perrin,Male,2004-03-13,2019-11-18,,Marketing,Digital Marketing Analyst,EMP0220,Lyon,Full-time,60000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0351,Arthur,Lefebvre,Female,1979-12-04,2024-09-24,,Operations,Operations Manager,EMP0077,Lyon,Full-time,91000.0,1.0,Employee Referral,False,False,False,False,False
+EMP0352,Yasmine,Moreau,Female,2001-04-10,2020-05-08,,Information Technology,IT Support Specialist,EMP0189,Lyon,Full-time,35000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0353,Camille,Roux,Male,1990-10-12,2021-08-29,,Information Technology,IT Support Specialist,EMP0291,Lyon,Full-time,53000.0,4.0,Indeed,False,False,False,False,False
+EMP0354,Paul,Robert,Male,1968-12-16,2025-06-16,,Operations,Process Specialist,EMP0368,Bordeaux,Full-time,41000.0,4.0,Recruitment Agency,False,False,False,False,False
+EMP0355,Ethan,Garnier,Male,1972-01-24,2020-12-24,,Product,Product Manager,EMP0396,Paris,Full-time,81000.0,3.0,Company Website,False,False,False,False,False
+EMP0356,Anna,Francois,Male,1982-10-24,2020-10-31,2025-08-22,Sales,Business Development Representative,,Paris,Full-time,52000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0357,Manon,Fournier,Male,1977-11-06,2023-08-14,2025-10-07,Marketing,Brand Manager,EMP0345,Lille,Full-time,47000.0,3.0,Campus Recruitment,False,False,False,False,False
+EMP0358,Lina,Lefebvre,Female,2001-08-09,2023-04-10,,Marketing,Marketing Specialist,EMP0115,Paris,Full-time,51000.0,4.0,Company Website,False,False,False,False,False
+EMP0359,Arthur,Boyer,Male,1988-06-05,2022-11-08,,Marketing,Brand Manager,EMP0098,Paris,Full-time,87000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0360,Hugo,Petit,Male,1971-03-21,2021-01-23,,Operations,Operations Analyst,,Remote,Fixed-term,33000.0,3.0,Indeed,False,False,False,False,False
+EMP0361,Anna,Perrin,Male,1962-05-13,2024-04-22,,Operations,Process Specialist,EMP0137,Paris,Internship,69000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0362,Sarah,Garnier,Female,1999-10-04,2021-10-10,,Marketing,Brand Manager,EMP0254,Lyon,Part-time,72000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0363,Leo,Mercier,Prefer not to say,1999-11-28,2025-01-23,,Finance,Payroll Specialist,EMP0221,Lyon,Full-time,59000.0,4.0,Indeed,False,False,False,False,False
+EMP0364,Alice,Martin,Female,1991-02-23,2024-12-26,,Sales,Sales Manager,EMP0308,Paris,Full-time,56000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0365,Alice,Andre,Male,2004-02-18,2024-04-05,,Product,UX Designer,EMP0422,Paris,Full-time,48000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0366,Louis,Girard,Male,1982-06-02,2025-04-15,,Finance,Finance Manager,EMP0347,Paris,Full-time,46000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0367,Elena,Blanc,Female,1997-01-16,2024-12-18,,Finance,Payroll Specialist,EMP0093,Paris,Full-time,59000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0368,Chloe,Martin,Female,1961-12-26,2019-03-21,2025-06-18,Finance,Payroll Specialist,EMP0075,Paris,Full-time,77000.0,3.0,Indeed,False,False,False,False,False
+EMP0369,Lucas,Moreau,Male,2004-09-17,2023-09-18,,Product,Product Owner,EMP0500,Paris,Part-time,85000.0,5.0,Employee Referral,False,False,False,False,False
+EMP0370,Paul,Bernard,Female,1994-03-26,2024-04-09,2025-03-21,Customer Support,Customer Support Specialist,EMP0317,Lyon,Full-time,80000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0371,Anna,Andre,Male,1978-09-13,2020-01-20,,Sales,Account Executive,EMP0128,Paris,Full-time,70000.0,2.0,Employee Referral,False,False,False,False,False
+EMP0372,Ines,Francois,Female,1979-07-16,2022-05-08,2022-11-20,Product,Product Analyst,EMP0351,Paris,Full-time,81000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0373,Sarah,Morin,Female,2002-08-21,2019-06-22,,Operations,Operations Analyst,EMP0044,Paris,Full-time,61000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0374,Maya,Boyer,Female,1969-08-20,2020-09-22,,Finance,Accountant,EMP0069,Paris,Internship,79000.0,4.0,Company Website,False,False,False,False,False
+EMP0375,Lina,Richard,Female,1972-02-01,2023-03-28,,Information Technology,Data Analyst,EMP0499,Paris,Full-time,64000.0,3.0,Indeed,False,False,False,False,False
+EMP0376,Sofia,Girard,Female,1974-05-21,2024-04-02,,Human Resources,HR Business Partner,EMP0352,Bordeaux,Full-time,53000.0,1.0,LinkedIn,False,False,False,False,False
+EMP0377,Manon,Clement,Female,1992-08-30,2019-03-18,,Operations,Process Specialist,EMP0197,Bordeaux,Full-time,64000.0,3.0,Indeed,False,False,False,False,False
+EMP0378,Nathan,Garnier,Female,1988-12-09,2020-09-23,,Sales,Account Executive,EMP0377,Paris,Full-time,31000.0,5.0,Indeed,False,False,False,False,False
+EMP0379,Emma,Martin,Male,1994-11-11,2024-06-11,2024-09-25,Marketing,Content Manager,EMP0038,Marseille,Full-time,53000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0380,Noah,Moreau,Male,1965-06-12,2019-11-24,,Information Technology,Software Engineer,EMP0031,Bordeaux,Fixed-term,81000.0,2.0,Company Website,False,False,False,False,False
+EMP0381,Nathan,Andre,Female,1968-09-17,2022-05-29,2023-11-12,Finance,Payroll Specialist,EMP0477,Bordeaux,Full-time,72000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0382,Adam,Richard,Female,2001-02-25,2025-06-19,,Operations,Process Specialist,EMP0466,Remote,Full-time,65000.0,3.0,Company Website,False,False,False,False,False
+EMP0383,Ethan,Durand,Female,1989-02-15,2022-07-14,,Customer Support,Customer Success Manager,EMP0311,Bordeaux,Full-time,50000.0,3.0,Company Website,False,False,False,False,False
+EMP0384,Leo,Laurent,Female,2000-08-02,2021-11-06,,Sales,Account Executive,,Paris,Full-time,68000.0,3.0,Campus Recruitment,False,False,False,False,False
+EMP0385,Anna,Mercier,Male,1988-04-01,2021-06-27,,Human Resources,HRIS Specialist,,Paris,Full-time,65000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0386,Lina,Morin,Male,1972-06-01,2024-02-29,,Information Technology,IT Support Specialist,EMP0384,Bordeaux,Full-time,48000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0387,Lucas,Boyer,Male,1975-07-06,2022-08-22,,Sales,Sales Operations Analyst,EMP0003,Paris,Full-time,34000.0,4.0,Company Website,False,False,False,False,False
+EMP0388,Sofia,Garnier,Male,1989-12-31,2019-08-18,,Information Technology,Software Engineer,EMP0318,Marseille,Full-time,86000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0389,Ines,Roux,Male,1963-09-11,2023-04-16,2025-01-01,Information Technology,Software Engineer,EMP0203,Paris,Full-time,38000.0,4.0,Indeed,False,False,False,False,False
+EMP0390,Manon,Garcia,Female,1973-04-12,2022-04-01,,Finance,Accountant,EMP0068,Bordeaux,Full-time,55000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0391,Camille,Chevalier,Male,2003-10-08,2024-05-23,,Sales,Sales Operations Analyst,,Paris,Full-time,63000.0,3.0,Campus Recruitment,False,False,False,False,False
+EMP0392,Arthur,Blanc,Female,1997-02-07,2025-06-17,2025-12-09,Sales,Sales Operations Analyst,EMP0298,Marseille,Full-time,30000.0,3.0,Indeed,False,False,False,False,False
+EMP0393,Noah,Morin,Female,1977-11-30,2023-12-10,2024-11-03,Operations,Operations Manager,EMP0087,Lille,Full-time,78000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0394,Camille,Andre,Female,1987-05-17,2022-03-24,2023-02-04,Sales,Sales Operations Analyst,EMP0477,Marseille,Full-time,42000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0395,Elena,Blanc,Male,1961-08-25,2020-08-01,,Information Technology,Data Analyst,EMP0240,Paris,Full-time,32000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0396,Elena,Petit,Female,1992-04-25,2019-02-04,2022-05-20,Customer Support,Customer Success Manager,EMP0163,Lyon,Fixed-term,43000.0,3.0,Indeed,False,False,False,False,False
+EMP0397,Gabriel,Simon,Prefer not to say,1976-09-21,2025-09-11,,Information Technology,Systems Administrator,EMP0222,Paris,Full-time,31000.0,5.0,Indeed,False,False,False,False,False
+EMP0398,Camille,Perrin,Female,1991-07-28,2020-10-05,2024-11-04,Information Technology,Systems Administrator,EMP0060,Lille,Internship,46000.0,2.0,Campus Recruitment,False,False,False,False,False
+EMP0399,Adam,Blanc,Female,1985-02-19,2019-05-01,,Information Technology,IT Support Specialist,EMP0066,Paris,Full-time,77000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0400,Chloe,Laurent,Female,1989-07-17,2025-06-04,2025-10-11,Sales,Sales Manager,EMP0499,Lyon,Full-time,74000.0,3.0,Indeed,False,False,False,False,False
+EMP0401,Paul,Martin,Male,1974-03-06,2020-08-17,,Information Technology,Data Analyst,EMP0383,Lille,Fixed-term,49000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0402,Hugo,Robert,Non-binary,1987-03-20,2023-08-23,,Sales,Sales Manager,EMP0221,Paris,Fixed-term,46000.0,4.0,Recruitment Agency,False,False,False,False,False
+EMP0403,Yasmine,Blanc,Female,1980-09-18,2025-11-11,,Marketing,Brand Manager,EMP0449,Marseille,Full-time,80000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0404,Jules,Dubois,Female,2004-02-02,2023-03-12,2024-07-10,Sales,Sales Manager,EMP0425,Bordeaux,Full-time,93000.0,5.0,Employee Referral,False,False,False,False,False
+EMP0405,Maxime,Lefebvre,Male,2003-12-15,2019-09-28,2024-11-29,Operations,Project Coordinator,EMP0136,Paris,Fixed-term,80000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0406,Ines,Boyer,Female,1963-06-15,2025-05-31,,Sales,Account Executive,EMP0224,Lyon,Part-time,95000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0407,Gabriel,Blanc,Female,1964-06-03,2024-10-15,,Finance,Financial Analyst,,Marseille,Fixed-term,47000.0,3.0,Company Website,False,False,False,False,False
+EMP0408,Ines,Garcia,Male,2000-07-10,2020-08-05,,Finance,Finance Manager,EMP0252,Lyon,Full-time,88000.0,3.0,Indeed,False,False,False,False,False
+EMP0409,Paul,Petit,Female,1978-02-11,2021-01-02,,Customer Support,Customer Support Specialist,EMP0078,Paris,Full-time,76000.0,3.0,Indeed,False,False,False,False,False
+EMP0410,Ines,Bernard,Female,1967-08-27,2024-01-15,,Sales,Sales Manager,EMP0473,Lille,Part-time,92000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0411,Maya,Laurent,Female,1973-06-19,2025-05-05,,Finance,Accountant,EMP0409,Paris,Full-time,49000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0412,Leo,Fournier,Female,1960-04-25,2020-06-22,,Marketing,Content Manager,EMP0097,Paris,Full-time,64000.0,1.0,Recruitment Agency,False,False,False,False,False
+EMP0413,Maxime,Durand,Male,1999-08-23,2024-05-02,,Human Resources,HR Generalist,EMP0118,Paris,Full-time,70000.0,3.0,Indeed,False,False,False,False,False
+EMP0414,Hugo,Garcia,Female,1963-04-18,2019-08-14,,Finance,Accountant,EMP0241,Paris,Full-time,50000.0,2.0,Indeed,False,False,False,False,False
+EMP0415,Leo,Lefebvre,Male,1975-12-01,2022-03-10,,Product,Product Manager,EMP0362,Bordeaux,Full-time,79000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0416,Lucas,Petit,Male,1972-01-26,2025-03-04,2025-09-30,Finance,Financial Analyst,EMP0060,Lyon,Full-time,42000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0417,Noah,Mercier,Male,1985-10-06,2025-10-13,,Sales,Sales Operations Analyst,,Lyon,Full-time,70000.0,5.0,Indeed,False,False,False,False,False
+EMP0418,Juliette,Petit,Female,1976-02-21,2024-07-31,,Customer Support,Support Team Lead,,Lille,Full-time,36000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0419,Camille,Francois,Female,1997-02-22,2025-11-25,,Human Resources,HR Generalist,EMP0183,Paris,Part-time,71000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0420,Lea,Simon,Female,1960-07-19,2024-09-06,,Finance,Finance Manager,,Remote,Full-time,92000.0,4.0,Indeed,False,False,False,False,False
+EMP0421,Juliette,Legrand,Male,1963-03-11,2024-05-16,,Marketing,Brand Manager,EMP0235,Remote,Full-time,64000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0422,Anna,Perrin,Male,1986-11-08,2019-08-18,,Sales,Business Development Representative,EMP0434,Paris,Full-time,67000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0423,Hugo,Garnier,Female,1962-10-18,2020-09-03,,Information Technology,Data Analyst,EMP0076,Marseille,Full-time,69000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0424,Gabriel,Richard,Male,1984-05-10,2022-07-12,,Sales,Account Executive,EMP0048,Paris,Full-time,92000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0425,Paul,Garnier,Female,1968-04-22,2019-06-03,,Sales,Business Development Representative,EMP0146,Bordeaux,Full-time,41000.0,5.0,Employee Referral,False,False,False,False,False
+EMP0426,Elena,Garnier,Non-binary,1968-10-24,2020-08-09,,Customer Support,Support Team Lead,EMP0087,Paris,Full-time,77000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0427,Amir,Laurent,Male,1967-10-24,2022-06-27,,Information Technology,IT Support Specialist,EMP0422,Paris,Full-time,78000.0,1.0,Company Website,False,False,False,False,False
+EMP0428,Ethan,Girard,Male,1988-08-18,2021-02-27,,Operations,Operations Analyst,EMP0457,Paris,Full-time,36000.0,5.0,LinkedIn,False,False,False,False,False
+EMP0429,Sarah,Andre,Male,1984-04-25,2022-12-05,,Finance,Payroll Specialist,EMP0109,Paris,Full-time,33000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0430,Maxime,Guerin,Female,1964-07-11,2019-04-29,,Finance,Payroll Specialist,EMP0498,Marseille,Full-time,68000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0431,Chloe,Thomas,Male,1977-10-10,2022-07-03,,Operations,Process Specialist,EMP0393,Paris,Full-time,79000.0,3.0,Campus Recruitment,False,False,False,False,False
+EMP0432,Nathan,Guerin,Prefer not to say,2001-10-02,2022-06-25,,Sales,Business Development Representative,EMP0214,Bordeaux,Full-time,45000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0433,Lina,Robert,Female,1962-09-18,2022-08-23,,Human Resources,HR Generalist,,Paris,Full-time,47000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0434,Theo,Lefebvre,Male,1966-05-13,2020-03-14,,Operations,Operations Analyst,EMP0256,Paris,Full-time,70000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0435,Elena,Mercier,Female,1999-01-21,2025-08-17,,Sales,Sales Operations Analyst,EMP0455,Paris,Full-time,73000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0436,Amir,Legrand,Female,1968-10-04,2025-09-07,,Customer Support,Customer Success Manager,EMP0146,Paris,Fixed-term,35000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0437,Lea,Clement,Male,1960-01-07,2019-09-09,2021-06-29,Operations,Project Coordinator,EMP0349,Paris,Full-time,69000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0438,Yasmine,Robert,Male,1999-01-01,2022-06-01,,Operations,Project Coordinator,EMP0192,Paris,Internship,69000.0,3.0,Indeed,False,False,False,False,False
+EMP0439,Elena,Mercier,Male,1960-01-28,2025-02-26,,Operations,Process Specialist,EMP0488,Marseille,Full-time,86000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0440,Maxime,Garcia,Male,1999-01-16,2023-04-17,,Sales,Sales Manager,EMP0166,Paris,Full-time,54000.0,5.0,LinkedIn,False,False,False,False,False
+EMP0441,Juliette,Garcia,Male,1961-05-29,2020-05-29,2021-01-20,Finance,Payroll Specialist,EMP0042,Lille,Full-time,37000.0,2.0,Campus Recruitment,False,False,False,False,False
+EMP0442,Alice,Mercier,Female,1976-02-17,2025-10-11,,Sales,Sales Operations Analyst,EMP0363,Lille,Part-time,43000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0443,Hugo,Mercier,Male,1984-02-26,2021-08-27,,Sales,Sales Operations Analyst,EMP0233,Remote,Full-time,66000.0,4.0,Campus Recruitment,False,False,False,False,False
+EMP0444,Adam,Thomas,Male,2001-09-17,2019-11-24,2023-04-11,Sales,Business Development Representative,EMP0138,Marseille,Full-time,70000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0445,Juliette,Laurent,Male,1960-12-19,2022-11-08,,Sales,Business Development Representative,EMP0003,Paris,Full-time,56000.0,,Company Website,False,False,False,False,False
+EMP0446,Noah,Martin,Male,1983-05-14,2025-09-13,,Human Resources,Talent Acquisition Specialist,EMP0023,Lyon,Full-time,94000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0447,Anna,Mercier,Male,1984-12-04,2020-06-03,,Information Technology,IT Support Specialist,EMP0487,Marseille,Full-time,78000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0448,Chloe,Blanc,Female,1983-06-09,2023-02-23,,Operations,Operations Manager,EMP0486,Bordeaux,Full-time,30000.0,,Employee Referral,False,False,False,False,False
+EMP0449,Camille,Chevalier,Male,1981-05-07,2023-08-19,,Marketing,Marketing Specialist,EMP0376,Paris,Full-time,84000.0,2.0,Indeed,False,False,False,False,False
+EMP0450,Camille,Robert,Prefer not to say,1987-01-14,2024-03-15,,Sales,Sales Operations Analyst,,Paris,Fixed-term,74000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0451,Jules,Blanc,Male,1988-04-27,2024-01-13,,Product,UX Designer,EMP0067,Paris,Full-time,71000.0,5.0,Recruitment Agency,False,False,False,False,False
+EMP0452,Lea,Girard,Female,1982-11-28,2021-12-29,,Marketing,Digital Marketing Analyst,EMP0025,Marseille,Full-time,77000.0,3.0,Company Website,False,False,False,False,False
+EMP0453,Louis,Boyer,Male,1960-12-12,2021-01-06,,Marketing,Digital Marketing Analyst,EMP0145,Paris,Full-time,35000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0454,Hugo,Thomas,Male,1965-02-06,2019-05-20,2020-08-28,Product,Product Analyst,EMP0029,Paris,Part-time,71000.0,4.0,Campus Recruitment,False,False,False,False,False
+EMP0455,Anna,Moreau,Male,1976-07-29,2025-05-07,,Customer Support,Customer Success Manager,EMP0281,Marseille,Full-time,91000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0456,Nathan,Roux,Female,1966-08-21,2022-08-17,,Information Technology,Software Engineer,,Lyon,Full-time,45000.0,4.0,Campus Recruitment,False,False,False,False,False
+EMP0457,Maya,Guerin,Female,1976-01-04,2021-04-01,,Marketing,Digital Marketing Analyst,EMP0205,Paris,Full-time,69000.0,2.0,Employee Referral,False,False,False,False,False
+EMP0458,Chloe,Guerin,Male,2000-01-01,2019-10-26,2022-11-15,Human Resources,Talent Acquisition Specialist,EMP0123,Lille,Full-time,31000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0459,Ines,Guerin,Female,2004-01-08,2025-06-11,2025-12-08,Sales,Sales Operations Analyst,,Paris,Full-time,33000.0,3.0,Company Website,False,False,False,False,False
+EMP0460,Yasmine,Simon,Female,1992-03-14,2025-01-01,,Information Technology,Software Engineer,EMP0046,Lille,Full-time,71000.0,3.0,Campus Recruitment,False,False,False,False,False
+EMP0461,Elena,Michel,Prefer not to say,1975-11-05,2022-04-02,,Sales,Sales Operations Analyst,EMP0107,Paris,Full-time,54000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0462,Sofia,Laurent,Female,1972-07-21,2023-11-29,,Human Resources,HR Business Partner,EMP0400,Lyon,Internship,54000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0463,Adam,Girard,Female,1961-06-21,2024-01-15,,Human Resources,HR Business Partner,EMP0332,Remote,Part-time,36000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0464,Elena,Faure,Female,1966-06-18,2025-01-06,2025-08-03,Human Resources,HRIS Specialist,EMP0335,Paris,Full-time,90000.0,2.0,Employee Referral,False,False,False,False,False
+EMP0465,Juliette,Blanc,Female,1968-09-23,2019-07-24,,Sales,Sales Manager,EMP0153,Paris,Full-time,35000.0,3.0,Company Website,False,False,False,False,False
+EMP0466,Amir,Bernard,Prefer not to say,1996-01-25,2021-04-10,,Information Technology,IT Support Specialist,EMP0222,Paris,Full-time,84000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0467,Juliette,Garnier,Female,1997-03-30,2020-05-09,,Finance,Payroll Specialist,EMP0472,Bordeaux,Full-time,67000.0,2.0,LinkedIn,False,False,False,False,False
+EMP0468,Juliette,Francois,Female,1967-03-30,2019-03-06,,Human Resources,HR Business Partner,EMP0351,Marseille,Full-time,87000.0,3.0,Indeed,False,False,False,False,False
+EMP0469,Emma,Faure,Non-binary,2000-05-29,2021-04-24,2023-01-28,Sales,Business Development Representative,EMP0184,Paris,Full-time,40000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0470,Louis,Roux,Male,1977-03-20,2019-01-19,,Finance,Accountant,EMP0427,Paris,Full-time,79000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0471,Camille,Simon,Female,2002-07-24,2021-03-04,2022-04-03,Sales,Sales Operations Analyst,EMP0103,Paris,Fixed-term,52000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0472,Lina,Simon,Female,1975-10-12,2019-08-03,,Finance,Payroll Specialist,EMP0454,Paris,Full-time,44000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0473,Theo,Mercier,Female,1969-11-17,2022-08-27,,Information Technology,Systems Administrator,EMP0138,Paris,Full-time,53000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0474,Sarah,Robert,Female,2000-10-26,2023-11-21,2025-11-04,Finance,Financial Analyst,EMP0217,Marseille,Full-time,52000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0475,Juliette,Francois,Female,1969-12-19,2019-09-02,,Customer Support,Support Team Lead,EMP0217,Remote,Full-time,87000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0476,Camille,Martin,Male,1980-08-09,2020-11-27,,Human Resources,HR Business Partner,EMP0315,Bordeaux,Full-time,68000.0,4.0,Campus Recruitment,False,False,False,False,False
+EMP0477,Lucas,Bernard,Male,1998-12-16,2021-10-07,,Marketing,Brand Manager,EMP0323,Bordeaux,Full-time,66000.0,1.0,LinkedIn,False,False,False,False,False
+EMP0478,Alice,Guerin,Male,1995-05-18,2024-08-27,2025-08-23,Sales,Sales Operations Analyst,EMP0021,Remote,Part-time,44000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0479,Paul,Mercier,Female,1981-06-12,2020-06-27,,Marketing,Marketing Specialist,EMP0499,Remote,Full-time,75000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0480,Ines,Perrin,Male,1996-05-13,2024-03-14,,Finance,Finance Manager,EMP0115,Lyon,Full-time,28000.0,4.0,Indeed,False,False,False,False,False
+EMP0481,Sarah,Boyer,Male,1984-03-15,2022-04-29,,Operations,Operations Analyst,EMP0366,Lyon,Full-time,74000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0482,Ethan,Guerin,Male,1969-12-15,2023-01-30,,Information Technology,IT Support Specialist,EMP0254,Paris,Full-time,71000.0,4.0,Employee Referral,False,False,False,False,False
+EMP0483,Amir,Dubois,Male,1970-03-10,2022-10-03,,Marketing,Digital Marketing Analyst,EMP0332,Paris,Full-time,75000.0,4.0,Recruitment Agency,False,False,False,False,False
+EMP0484,Elena,Andre,Female,1997-12-10,2021-12-31,,Information Technology,Data Analyst,EMP0149,Lyon,Full-time,63000.0,2.0,Employee Referral,False,False,False,False,False
+EMP0485,Emma,Petit,Male,1965-11-20,2023-02-16,,Finance,Accountant,EMP0041,Paris,Full-time,40000.0,5.0,Employee Referral,False,False,False,False,False
+EMP0486,Arthur,Garcia,Male,1978-04-29,2020-08-29,,Sales,Sales Operations Analyst,,Bordeaux,Full-time,64000.0,2.0,Campus Recruitment,False,False,False,False,False
+EMP0487,Sofia,Faure,Male,1965-08-24,2019-03-29,,Human Resources,Talent Acquisition Specialist,EMP0077,Lyon,Part-time,51000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0488,Arthur,Laurent,Male,1999-12-12,2024-12-11,,Sales,Account Executive,,Paris,Fixed-term,81000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0489,Leo,Clement,Female,1974-12-04,2022-03-10,,Marketing,Content Manager,EMP0154,Paris,Full-time,40000.0,4.0,LinkedIn,False,False,False,False,False
+EMP0490,Chloe,Michel,Female,1971-05-07,2020-04-23,2022-05-01,Sales,Sales Operations Analyst,EMP0268,Lyon,Full-time,73000.0,,Indeed,False,False,False,False,False
+EMP0491,Alice,Boyer,Female,1970-11-24,2020-10-27,,Product,UX Designer,EMP0292,Marseille,Full-time,59000.0,3.0,LinkedIn,False,False,False,False,False
+EMP0492,Anna,Roux,Male,1986-01-01,2022-04-25,,Product,UX Designer,EMP0040,Marseille,Internship,82000.0,4.0,Indeed,False,False,False,False,False
+EMP0493,Sarah,Bernard,Female,1972-07-04,2024-05-15,,Marketing,Content Manager,,Lyon,Full-time,43000.0,3.0,Indeed,False,False,False,False,False
+EMP0494,Ines,Durand,Female,1984-12-07,2021-06-28,,Information Technology,Systems Administrator,EMP0262,Paris,Fixed-term,92000.0,,Indeed,False,False,False,False,False
+EMP0495,Gabriel,Michel,Female,1965-01-10,2025-10-14,,Customer Support,Customer Success Manager,EMP0049,Paris,Full-time,53000.0,3.0,Recruitment Agency,False,False,False,False,False
+EMP0496,Paul,Perrin,Male,1967-11-10,2023-12-31,,Information Technology,Systems Administrator,EMP0369,Bordeaux,Full-time,58000.0,3.0,Employee Referral,False,False,False,False,False
+EMP0497,Lina,Chevalier,Female,1967-09-21,2023-08-24,2025-07-15,Finance,Payroll Specialist,EMP0130,Paris,Internship,50000.0,5.0,Employee Referral,False,False,False,False,False
+EMP0498,Ines,Laurent,Male,1984-07-09,2023-08-05,,Sales,Sales Operations Analyst,EMP0300,Paris,Full-time,37000.0,3.0,Company Website,False,False,False,False,False
+EMP0499,Sofia,Legrand,Male,1987-04-07,2022-05-21,,Sales,Sales Operations Analyst,EMP0258,Paris,Full-time,38000.0,3.0,Company Website,False,False,False,False,False
+EMP0500,Noah,Boyer,Male,2004-02-17,2022-03-24,,Customer Support,Customer Success Manager,EMP0380,Lyon,Full-time,61000.0,,Company Website,False,False,False,False,False

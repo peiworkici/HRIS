@@ -1,0 +1,17 @@
+NovaTech — Workforce Analytics Project
+
+Company: NovaTech
+
+Industry: Technology
+
+Employees: Approximately 500
+
+HR department: 8 HR professionals
+
+Reporting period: January 2025 – December 2025
+
+Stakeholder: HR Director
+
+Problem: HR management lacks a centralized and reliable overview of workforce movements, employee turnover, and departmental headcount.
+
+Objective: Build a workforce analytics solution to improve HR reporting, monitor employee movements, identify workforce trends, and support decision-making.

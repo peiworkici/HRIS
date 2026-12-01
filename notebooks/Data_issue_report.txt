@@ -1,0 +1,5 @@
+Data_quality_summary                       issue  records_affected
+0     Duplicate employee IDs                 2
+1         Missing hire dates                 1
+2           Missing salaries                 1
+3  Invalid termination dates                 1
