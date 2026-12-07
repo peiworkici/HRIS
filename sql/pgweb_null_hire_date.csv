@@ -1,0 +1,2 @@
+employee_id,first_name,last_name,gender,date_of_birth,hire_date,termination_date,department,job_title,manager_id,location,employment_type,salary,performance_rating,recruitment_source,duplicate_employee_id,missing_hire_date,missing_salary,invalid_termination_date,invalid_gender_category
+EMP0018,Lucas,Richard,Male,1968-05-14 00:00:00,,,Product,Product Owner,EMP0386,Paris,Full-time,42000.00,3.0,Employee Referral,false,true,false,false,false

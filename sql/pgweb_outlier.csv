@@ -1,0 +1,2 @@
+employee_id,first_name,last_name,gender,date_of_birth,hire_date,termination_date,department,job_title,manager_id,location,employment_type,salary,performance_rating,recruitment_source,duplicate_employee_id,missing_hire_date,missing_salary,invalid_termination_date,invalid_gender_category
+EMP0089,Noah,Bernard,Male,1970-03-13 00:00:00,2021-12-22 00:00:00,2018-02-01 00:00:00,Operations,Project Coordinator,,Lyon,Full-time,35000.00,3.0,Employee Referral,false,false,false,true,false
